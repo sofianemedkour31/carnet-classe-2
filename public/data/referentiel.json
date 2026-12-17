@@ -1,0 +1,4129 @@
+{
+ "version": "2025-c2-v1",
+ "genere": "2026-10-23",
+ "items": [
+  {
+   "id": "MA-CP-NE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comparer et dénombrer des collections en les organisant.",
+   "indices": "dénombrer compter collection dizaines unités groupes de dix",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Construire des collections de cardinal donné.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre la suite écrite et la suite orale des nombres jusqu'à cent.",
+   "indices": "comptine numérique compter de un en un de dix en dix à rebours dictée de nombres",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre et utiliser diverses représentations d'un nombre et passer de l'une à l'autre.",
+   "indices": "écriture en chiffres en lettres décomposition unités de numération matériel",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-05",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre la valeur des chiffres en fonction de leur position (unités, dizaines).",
+   "indices": "numération position chiffre des dizaines chiffre des unités",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-06",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comparer, encadrer, intercaler des nombres entiers en utilisant les symboles =, < et >.",
+   "indices": "comparer nombres plus grand plus petit encadrer",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-07",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Ordonner des nombres dans l'ordre croissant ou décroissant.",
+   "indices": "ranger ordre croissant décroissant",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-08",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Savoir placer des nombres sur une demi-droite graduée de un en un.",
+   "indices": "droite graduée bande numérique file numérique",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-09",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre les nombres ordinaux jusqu'à « vingtième ».",
+   "indices": "premier deuxième troisième ordinal rang",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-10",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comprendre et utiliser les nombres ordinaux.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-11",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Repérer un rang ou une position dans une file orientée ou dans une liste d'objets ou de personnes.",
+   "indices": "rang position file",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-12",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Faire le lien entre le rang d'un objet dans une liste et le nombre d'éléments qui le précèdent.",
+   "indices": "combien devant moi",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-NE-13",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Utiliser les nombres ordinaux dans le cadre de l'étude de suites de symboles, de formes, de lettres ou de nombres.",
+   "indices": "suite répétitive motif algorithme",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-OP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre le sens de l'addition et de la soustraction.",
+   "indices": "addition soustraction sens opération inverse",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-OP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre et utiliser les symboles « + », « - » et « = ».",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-OP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Poser et effectuer des additions en colonnes.",
+   "indices": "addition posée en colonnes retenue technique opératoire",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-OP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre le sens de la multiplication.",
+   "indices": "fois additions itérées multiplication",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMF-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre dans les deux sens les tables d'addition.",
+   "indices": "tables d'addition égalités à trou compléments à 10 fluence calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMF-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre les doubles et les moitiés de nombres usuels.",
+   "indices": "doubles moitiés calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMN-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Utiliser ses connaissances en numération",
+   "libelle": "Ajouter ou soustraire 1 ou 2 à un nombre.",
+   "indices": "calcul mental +1 +2 -1 -2",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMN-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Utiliser ses connaissances en numération",
+   "libelle": "Ajouter ou soustraire 10 à un nombre.",
+   "indices": "calcul mental +10 -10 dizaine",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMN-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Utiliser ses connaissances en numération",
+   "libelle": "Ajouter ou soustraire 20, 30, 40, 50, 60, 70, 80 ou 90 à un nombre.",
+   "indices": "calcul mental dizaines entières",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Trouver le complément d'un nombre à la dizaine supérieure.",
+   "indices": "complément dizaine supérieure compléments à 10 calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Ajouter un nombre inférieur à 9 à un nombre.",
+   "indices": "calcul mental passage de la dizaine",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Ajouter 9 à un nombre.",
+   "indices": "calcul mental +9 ajouter 10 enlever 1",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Ajouter deux nombres inférieurs à 100.",
+   "indices": "calcul mental somme décomposition",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Déterminer la moitié d'un nombre pair.",
+   "indices": "moitié calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-CMP-06",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Soustraire un nombre inférieur à 10 à un nombre entier de dizaines.",
+   "indices": "calcul mental casser une dizaine",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs en une étape du type parties-tout.",
+   "indices": "parties-tout partie tout on cherche ce qu'il reste chercher une partie chercher le tout il reste combien reste-t-il reste restant enlève enlever retire retirer perdu perd mangé donne donné distribue dépense achète ajoute ajouter gagne reçoit arrive montent descendent en tout au total ensemble combien y a-t-il recherche d'une partie recherche du tout transformation ajout retrait avait avaient maintenant avant au début état initial état final schéma en barre addition soustraction",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs en deux étapes (champ numérique inférieur ou égal à 30).",
+   "indices": "deux étapes plusieurs étapes problème complexe étape intermédiaire rendre la monnaie d'abord ensuite schéma pour chaque étape",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes multiplicatifs en une étape (champ numérique inférieur ou égal à 30).",
+   "indices": "multiplicatif multiplication groupes paquets boîtes chaque fois rangées partage équitable partager distribuer équitablement combien de parts valeur d'une part combien chacun équipes de division additions itérées",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Utiliser le lexique spécifique associé aux longueurs.",
+   "indices": "long court près loin",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Comparer des objets selon leur longueur.",
+   "indices": "comparer longueurs plus long plus court",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Comparer des segments selon leur longueur.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Savoir mesurer la longueur d'un segment en utilisant une règle graduée.",
+   "indices": "mesurer règle graduée segment",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre et utiliser les unités mètre et centimètre et les symboles associés (m et cm).",
+   "indices": "mètre centimètre unité",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-06",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre quelques longueurs de référence.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-LO-07",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Savoir qu'un mètre est égal à cent centimètres.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MA-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Utiliser le lexique associé aux masses.",
+   "indices": "lourd léger",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MA-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Comparer des objets selon leur masse.",
+   "indices": "soupeser balance Roberval plus lourd",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Utiliser le lexique spécifique lié à la monnaie.",
+   "indices": "euros pièces billets prix plus cher moins cher",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Comparer les valeurs de deux ensembles constitués de pièces de monnaie ou de deux ensembles constitués de pièces et de billets.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Déterminer la valeur en euro d'un ensemble constitué de pièces et de billets.",
+   "indices": "monnaie compter somme argent",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Constituer une somme d'argent donnée avec des pièces et des billets.",
+   "indices": "faire une somme monnaie",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-MO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Simuler des achats en manipulant des pièces et des billets fictifs. Rendre la monnaie.",
+   "indices": "marchande achats rendre la monnaie",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-TE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps",
+   "libelle": "Lire sur une horloge à aiguilles une heure donnée en heures entières.",
+   "indices": "lire l'heure horloge",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-TE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps",
+   "libelle": "Positionner les aiguilles d'une horloge correspondant à une heure donnée (uniquement des heures entières inférieures ou égales à douze).",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-TE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps",
+   "libelle": "Associer une heure à un moment de la journée.",
+   "indices": "moments de la journée matin midi soir",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-SO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Reconnaitre les solides usuels suivants : cube, boule, cône, cylindre, pavé.",
+   "indices": "solides cube boule cône cylindre pavé",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-SO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Nommer un cube, un pavé et une boule.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-SO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Décrire un cube ou un pavé en utilisant le terme « face ». Connaitre le nombre et la nature des faces d'un cube et d'un pavé.",
+   "indices": "faces",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-SO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Construire des cubes et des pavés.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Reconnaitre des formes planes (disque, carré, rectangle et triangle) dans un assemblage et dans son environnement proche.",
+   "indices": "formes géométriques figures carré rectangle triangle disque",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Nommer le disque, le carré, le rectangle et le triangle.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Donner une première description du carré, du rectangle, du triangle en utilisant les termes « sommet » et « côté ».",
+   "indices": "sommet côté",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Repérer visuellement des alignements.",
+   "indices": "alignement points alignés",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Utiliser la règle pour repérer ou vérifier des alignements.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-06",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Utiliser la règle comme instrument de tracé.",
+   "indices": "tracer à la règle",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-GP-07",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Construire un carré, un rectangle, un triangle ou un assemblage de ces figures sur du papier quadrillé ou pointé.",
+   "indices": "reproduction de figures quadrillage",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Connaitre et utiliser le vocabulaire lié aux positions relatives.",
+   "indices": "devant derrière à gauche à droite au-dessus au-dessous",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Situer des personnes ou des objets les uns par rapport aux autres ou par rapport à d'autres repères dans la classe.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Construire et utiliser des représentations de la classe pour localiser, mémoriser et communiquer un emplacement.",
+   "indices": "plan de la classe",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Construire et reproduire des assemblages de solides à partir d'un modèle en trois dimensions ou de représentations planes.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-05",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Se déplacer et décrire des déplacements dans la classe en s'orientant et en utilisant des repères.",
+   "indices": "déplacement orientation",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-06",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Construire et utiliser un plan de la classe pour communiquer un déplacement.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-RE-07",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Utiliser et produire une suite d'instructions qui codent un déplacement en utilisant un vocabulaire spatial précis.",
+   "indices": "codage programmation robot flèches quadrillage",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-DO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Collecter des données et présenter ces données sous forme d'un tableau ou d'un diagramme en barres.",
+   "indices": "enquête données tableau diagramme",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CP-DO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CP",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Construire et compléter un tableau à double entrée.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Dénombrer des collections en les organisant.",
+   "indices": "dénombrer centaines dizaines unités",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Construire des collections de cardinal donné.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre et utiliser la relation entre unités et dizaines, entre dizaines et centaines, entre unités et centaines.",
+   "indices": "échanges groupements dix unités = une dizaine numération",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre la suite écrite et la suite orale des nombres jusqu'à mille.",
+   "indices": "nombres jusqu'à 1000 dictée de nombres écrire en lettres",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre et utiliser diverses représentations d'un nombre et passer de l'une à l'autre.",
+   "indices": "décomposition écriture en chiffres en lettres",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre la valeur des chiffres en fonction de leur position dans un nombre.",
+   "indices": "chiffre des centaines position numération",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-07",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comparer, encadrer, intercaler des nombres entiers en utilisant les symboles (=, <, >).",
+   "indices": "comparer nombres encadrer",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-08",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Ordonner des nombres dans l'ordre croissant ou décroissant.",
+   "indices": "ranger ordre croissant",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-09",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comprendre et savoir utiliser les expressions « égal à », « supérieur à », « inférieur à », « compris entre … et … ».",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-10",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Savoir placer des nombres sur une demi-droite graduée.",
+   "indices": "droite graduée",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-11",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre les nombres ordinaux jusqu'à cent.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-12",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comprendre et utiliser les nombres ordinaux.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-13",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Repérer un rang ou une position dans une file orientée ou dans une liste d'objets ou de personnes.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-14",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Faire le lien entre le rang d'un objet dans une liste et le nombre d'éléments qui le précèdent.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-NE-15",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Utiliser les nombres ordinaux dans le cadre de suite de symboles, de lettres ou de nombres.",
+   "indices": "suite répétitive suite évolutive",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-FR-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Savoir interpréter, représenter, écrire et lire les fractions 1/2, 1/3, 1/4, 1/5, 1/6, 1/8 et 1/10.",
+   "indices": "fractions unitaires moitié demi quart tiers partage parts égales",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-FR-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Savoir interpréter, représenter, écrire et lire des fractions inférieures ou égales à 1.",
+   "indices": "fractions trois huitièmes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-FR-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Connaitre et utiliser les mots « dénominateur » et « numérateur ».",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-FR-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Comparer des fractions ayant le même dénominateur.",
+   "indices": "comparer fractions",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-FR-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Comparer des fractions dont le numérateur est 1.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-FR-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Additionner et soustraire des fractions de même dénominateur.",
+   "indices": "addition de fractions complément au tout",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-OP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Poser et effectuer des additions et des soustractions en colonnes.",
+   "indices": "addition posée soustraction posée technique opératoire retenue cassage compensation",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-OP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre et utiliser le symbole « × ».",
+   "indices": "multiplication fois",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-OP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre et savoir que la multiplication est commutative.",
+   "indices": "commutativité",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-OP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Connaitre la notion de parité d'un nombre.",
+   "indices": "pair impair",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMF-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre dans les deux sens les tables d'addition.",
+   "indices": "tables d'addition fluence calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMF-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre dans les deux sens les tables de multiplication.",
+   "indices": "tables de multiplication fluence calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMF-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre des faits multiplicatifs usuels.",
+   "indices": "doubles moitiés multiples de 25 calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMN-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Utiliser ses connaissances en numération",
+   "libelle": "Ajouter ou soustraire un nombre entier de dizaines à un nombre. Ajouter ou soustraire un nombre entier de centaines à un nombre.",
+   "indices": "calcul mental dizaines centaines",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMN-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Utiliser ses connaissances en numération",
+   "libelle": "Multiplier par 10 un nombre inférieur à 100.",
+   "indices": "multiplier par 10 glisse-nombres calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Ajouter 9, 19 ou 29 à un nombre.",
+   "indices": "calcul mental +9 +19 +29",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Soustraire 9 à un nombre.",
+   "indices": "calcul mental -9",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Soustraire un nombre inférieur à 9 à un nombre.",
+   "indices": "calcul mental passage de la dizaine inférieure",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Déterminer la moitié d'un nombre pair.",
+   "indices": "moitié calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-CMP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Calculer le produit d'un nombre compris entre 11 et 19 par un nombre inférieur à 10 en décomposant le plus grand des deux facteurs en la somme de deux nombres (propriété de distributivité de la multiplication par rapport à l'addition).",
+   "indices": "distributivité calcul mental multiplication",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs en une étape de type parties-tout.",
+   "indices": "parties-tout partie tout on cherche ce qu'il reste chercher une partie chercher le tout il reste combien reste-t-il reste restant enlève enlever retire retirer perdu perd mangé donne donné distribue dépense achète ajoute ajouter gagne reçoit arrive montent descendent en tout au total ensemble combien y a-t-il recherche d'une partie recherche du tout transformation ajout retrait avait avaient maintenant avant au début état initial état final schéma en barre addition soustraction",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs de comparaison en une étape.",
+   "indices": "comparaison combien de plus combien de moins de plus que de moins que plus grand plus petit écart différence entre deux quantités comparer deux collections qui en a le plus deux barres",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs en deux étapes.",
+   "indices": "deux étapes plusieurs étapes problème complexe étape intermédiaire rendre la monnaie d'abord ensuite schéma pour chaque étape",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes multiplicatifs en une étape.",
+   "indices": "multiplicatif multiplication groupes paquets boîtes chaque fois rangées partage équitable partager distribuer équitablement combien de parts valeur d'une part combien chacun équipes de division additions itérées",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes mixtes en deux étapes (une étape additive et une étape multiplicative).",
+   "indices": "problème mixte addition et multiplication prix unitaire acheter plusieurs objets facture plusieurs étapes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre et utiliser les unités mètre, centimètre, kilomètre et les symboles associés (m, cm et km).",
+   "indices": "unités de longueur",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Choisir l'unité la mieux adaptée pour exprimer une longueur.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre les relations entre les unités de longueur usuelles.",
+   "indices": "conversions 1 m = 100 cm",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Savoir mesurer la longueur d'un segment en utilisant une règle graduée.",
+   "indices": "mesurer règle",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Comparer des longueurs.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre quelques longueurs de référence.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-LO-07",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Estimer la longueur d'un objet du quotidien.",
+   "indices": "estimer",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MA-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Savoir identifier l'objet le plus léger (ou le plus lourd) parmi deux ou trois objets de volumes proches en les soupesant ou en utilisant une balance pour les peser.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MA-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Connaitre et utiliser les unités gramme et kilogramme et les symboles associés (g, kg).",
+   "indices": "peser grammes kilogrammes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MA-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Savoir que 1 kg est égal à 1 000 g.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MA-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Comparer des masses.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MA-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Disposer de quelques masses de référence. Estimer la masse d'objets du quotidien en gramme ou en kilogramme.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Connaitre le lien entre les euros et les centimes.",
+   "indices": "centimes euros 100 centimes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Comparer les valeurs en euro de deux ensembles constitués de pièces et de billets.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Déterminer la valeur en euro et centime d'euro d'un ensemble constitué de pièces et de billets.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Constituer avec des euros et des centimes d'euro une somme d'argent d'une valeur donnée.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Simuler des achats en manipulant des pièces et des billets fictifs. Rendre la monnaie.",
+   "indices": "marchande achats rendre la monnaie",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-MO-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Connaitre le sens de l'écriture à virgule d'une somme d'argent.",
+   "indices": "écriture à virgule prix",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-TE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Lire l'heure sur une horloge à aiguilles (lorsque l'heure est donnée en heures entières, en heures et demi-heure ou en heures et quarts d'heure).",
+   "indices": "lire l'heure horloge demi-heure quart d'heure",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-TE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Positionner les aiguilles d'une horloge correspondant à une heure donnée en heures entières, en heures et demi-heure ou en heures et quart d'heure.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-TE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Connaitre, utiliser et distinguer les heures du matin et celles de l'après-midi.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-TE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Connaitre les unités de mesure de durée, heure et minute, et les symboles associés (h et min).",
+   "indices": "durées heures minutes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-TE-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Comparer et mesurer des durées écoulées entre deux instants affichés sur une horloge (pour des intervalles de temps situés dans une même journée, avec des heures données en heures entières, en heures et demi-heure ou en heures et quarts d'heure).",
+   "indices": "durée écoulée calculer une durée",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-SO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Reconnaitre les solides usuels suivants : cube, boule, cône, pyramide, cylindre, pavé.",
+   "indices": "solides",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-SO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Nommer un cube, une boule, un pavé, un cône ou une pyramide.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-SO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Décrire un cube, un pavé ou une pyramide en utilisant les termes « face », « sommet » et « arête ».",
+   "indices": "faces sommets arêtes",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-SO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Connaitre le nombre et la nature des faces d'un cube ou d'un pavé.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-SO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Construire un cube, un pavé droit ou une pyramide.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Utiliser le vocabulaire géométrique approprié.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Reconnaitre, nommer et décrire un cercle, un carré, un rectangle, un triangle, un triangle rectangle en utilisant le vocabulaire approprié.",
+   "indices": "figures planes",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Connaitre les propriétés des angles et des égalités de longueur pour les carrés et les rectangles.",
+   "indices": "propriétés du carré du rectangle angle droit",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Reproduire ou construire un carré, un rectangle, un triangle, un triangle rectangle et un cercle ou un assemblage de ces figures.",
+   "indices": "reproduction de figures construction",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Utiliser la règle pour vérifier des alignements et l'équerre pour vérifier qu'un angle est droit.",
+   "indices": "équerre angle droit",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Utiliser la règle graduée, l'équerre et le compas comme instruments de tracé.",
+   "indices": "compas tracer",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-GP-07",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Connaitre et utiliser le code pour les angles droits.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Connaitre et utiliser le vocabulaire lié aux positions relatives.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Situer des personnes ou des objets les uns par rapport aux autres ou par rapport à d'autres repères dans un espace familier.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Construire et utiliser des représentations d'un espace familier pour localiser, mémoriser ou communiquer un emplacement.",
+   "indices": "plan maquette",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Construire des assemblages de cubes et de pavés.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-RE-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Le repérage dans l'espace",
+   "libelle": "Comprendre, utiliser et produire une suite d'instructions qui codent un déplacement en utilisant un vocabulaire spatial précis.",
+   "indices": "codage programmation déplacement",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-DO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Produire un tableau ou un diagramme en barres pour présenter des données recueillies.",
+   "indices": "diagramme en barres tableau enquête",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE1-DO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE1",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Lire et interpréter les données d'un diagramme en barres. Lire et interpréter les données d'un tableau à double entrée.",
+   "indices": "lire un tableau lire un graphique",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Dénombrer des collections.",
+   "indices": "dénombrer milliers",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Construire des collections de cardinal donné.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre et utiliser les relations entre les unités de numération.",
+   "indices": "milliers centaines dizaines unités échanges",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre la suite écrite et la suite orale des nombres jusqu'à dix-mille.",
+   "indices": "grands nombres 10 000 dictée de nombres écrire en lettres",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre et utiliser diverses représentations d'un nombre et passer de l'une à l'autre.",
+   "indices": "décomposition",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Connaitre la valeur des chiffres en fonction de leur position dans un nombre.",
+   "indices": "chiffre des milliers numération",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-07",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comparer, encadrer, intercaler des nombres entiers en utilisant les symboles (=, <, >).",
+   "indices": "comparer encadrer",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-08",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Ordonner des nombres dans l'ordre croissant ou décroissant.",
+   "indices": "ranger",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-09",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Comprendre et savoir utiliser les expressions « égal à », « supérieur à », « inférieur à », « compris entre … et … ».",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-NE-10",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les nombres entiers",
+   "libelle": "Savoir placer des nombres sur une demi-droite graduée.",
+   "indices": "droite graduée",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-FR-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Savoir établir des égalités de fractions inférieures ou égales à 1.",
+   "indices": "fractions égales équivalentes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-FR-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Partager une unité de longueur en fractions d'unité et mesurer des longueurs non entières par rapport à cette unité.",
+   "indices": "bande-unité règle graduée en fractions mesurer avec des fractions",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-FR-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Comparer des fractions inférieures à 1.",
+   "indices": "comparer fractions",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-FR-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les fractions",
+   "libelle": "Additionner et soustraire des fractions.",
+   "indices": "addition soustraction de fractions",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-OP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre et utiliser les mots « terme », « somme » et « différence ».",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-OP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Poser et effectuer des additions et des soustractions en colonnes.",
+   "indices": "addition posée soustraction posée technique opératoire",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-OP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre et utiliser les mots « facteur », « produit » et « multiple ».",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-OP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Comprendre le sens de la division et utiliser le symbole « ÷ ».",
+   "indices": "division partage",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-OP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Les quatre opérations",
+   "libelle": "Poser et effectuer des multiplications d'un nombre à deux ou trois chiffres par un nombre à un ou deux chiffres.",
+   "indices": "multiplication posée technique opératoire",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMF-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre dans les deux sens les tables d'addition.",
+   "indices": "tables d'addition fluence calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMF-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre dans les deux sens les tables de multiplication.",
+   "indices": "tables de multiplication fluence calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMF-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Mémoriser des faits numériques",
+   "libelle": "Connaitre des faits multiplicatifs usuels.",
+   "indices": "doubles moitiés décompositions de 60 calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMN-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Utiliser ses connaissances en numération",
+   "libelle": "Multiplier un nombre entier par 10 ou 100.",
+   "indices": "multiplier par 10 par 100 glisse-nombres calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Ajouter 8, 9, 18, 19, 28, 29, 38 ou 39 à un nombre.",
+   "indices": "calcul mental ajouter 9 19 29",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Soustraire 9, 19, 29 ou 39 à un nombre.",
+   "indices": "calcul mental soustraire 9",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Multiplier un nombre entier par 4 ou par 8.",
+   "indices": "calcul mental doubler",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Multiplier un nombre inférieur à 10 par un nombre entier de dizaines.",
+   "indices": "calcul mental multiplication",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CMP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "Calcul mental — Apprendre des procédures",
+   "libelle": "Calculer le produit d'un nombre compris entre 11 et 99 par un nombre inférieur à 10 en décomposant le plus grand des deux facteurs en la somme de deux nombres (propriété de distributivité de la multiplication par rapport à l'addition).",
+   "indices": "distributivité calcul mental",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-RP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs en une étape de types parties-tout et comparaison.",
+   "indices": "parties-tout partie tout on cherche ce qu'il reste chercher une partie chercher le tout il reste combien reste-t-il reste restant enlève enlever retire retirer perdu perd mangé donne donné distribue dépense achète ajoute ajouter gagne reçoit arrive montent descendent en tout au total ensemble combien y a-t-il recherche d'une partie recherche du tout transformation ajout retrait avait avaient maintenant avant au début état initial état final schéma en barre addition soustraction comparaison combien de plus combien de moins de plus que de moins que plus grand plus petit écart différence entre deux quantités comparer deux collections qui en a le plus deux barres",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-RP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes additifs en deux étapes.",
+   "indices": "deux étapes plusieurs étapes problème complexe étape intermédiaire rendre la monnaie d'abord ensuite schéma pour chaque étape",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-RP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes multiplicatifs en une étape.",
+   "indices": "multiplicatif multiplication groupes paquets boîtes chaque fois rangées partage équitable partager distribuer équitablement combien de parts valeur d'une part combien chacun équipes de division additions itérées",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-RP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes mixtes en deux ou trois étapes.",
+   "indices": "problème mixte addition et multiplication prix unitaire acheter plusieurs objets facture plusieurs étapes",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-RP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes de comparaison multiplicative en une étape.",
+   "indices": "fois plus fois moins comparaison multiplicative",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-RP-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Nombres, calcul et résolution de problèmes",
+   "sousDomaine": "La résolution de problèmes",
+   "libelle": "Résoudre des problèmes mettant en jeu des produits cartésiens.",
+   "indices": "combinaisons de combien de façons arbre tableau possibilités",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre et utiliser les unités mètre, décimètre, centimètre, millimètre, kilomètre et les symboles associés (m, dm, cm, mm, km).",
+   "indices": "unités de longueur",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Connaitre les relations entre les unités de longueur.",
+   "indices": "conversions",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Choisir l'unité la mieux adaptée pour exprimer une longueur.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Comparer des longueurs.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Tracer un segment de longueur donnée.",
+   "indices": "tracer mesurer règle",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Disposer de quelques longueurs de référence.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-07",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Estimer la longueur d'un objet ou une distance.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-08",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Savoir ce qu'est le périmètre d'une figure plane.",
+   "indices": "périmètre contour",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-09",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Comparer le périmètre de plusieurs polygones sans règle graduée, en utilisant un compas.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-LO-10",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les longueurs",
+   "libelle": "Déterminer le périmètre d'un polygone en utilisant une règle graduée.",
+   "indices": "calculer un périmètre",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MA-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Connaitre et utiliser les unités gramme, kilogramme et tonne et les symboles associés (g, kg, t).",
+   "indices": "masses peser",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MA-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Choisir l'unité la mieux adaptée pour exprimer une masse.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MA-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Connaitre les relations entre les unités de masse usuelles.",
+   "indices": "conversions",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MA-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Comparer des masses.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MA-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Disposer de quelques masses de référence.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MA-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les masses",
+   "libelle": "Estimer la masse d'un objet.",
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les contenances",
+   "libelle": "Comparer les contenances de différents objets.",
+   "indices": "contenance transvasement",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les contenances",
+   "libelle": "Connaitre et utiliser les unités litre, décilitre et centilitre et les symboles associés (L, dL et cL).",
+   "indices": "litre",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-CO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Les contenances",
+   "libelle": "Savoir que 1 L est égal à 10 dL et également à 100 cL.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Simuler des achats en manipulant des pièces et des billets fictifs. Rendre la monnaie.",
+   "indices": "marchande rendre la monnaie",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Poser et effectuer des additions de montants en euro.",
+   "indices": "nombres à virgule prix additions",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-MO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "La monnaie",
+   "libelle": "Poser et effectuer des soustractions de montants en euro.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-TE-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Lire l'heure sur une horloge à aiguilles.",
+   "indices": "lire l'heure",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-TE-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Positionner les aiguilles d'une horloge correspondant à une heure donnée en heures entières ou en heures et minutes.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-TE-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Comparer et mesurer des durées écoulées entre deux instants affichés sur une horloge (pour des intervalles de temps situés dans une même journée).",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-TE-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Grandeurs et mesures",
+   "sousDomaine": "Le repérage dans le temps et les durées",
+   "libelle": "Résoudre des problèmes à une ou deux étapes impliquant des durées.",
+   "indices": "problèmes de durées horaires",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-SO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Nommer un cube, une boule, un pavé, un cône, une pyramide ou un cylindre.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-SO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Décrire un cube, un pavé ou une pyramide en utilisant les termes « face », « sommet » et « arête ».",
+   "indices": "faces sommets arêtes",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-SO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Connaitre le nombre et la nature des faces d'un cube ou d'un pavé.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-SO-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Connaitre la nature des faces d'une pyramide.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-SO-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Construire un cube, un pavé ou une pyramide.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-SO-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "Les solides",
+   "libelle": "Construire un cube à partir d'un patron.",
+   "indices": "patron",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Utiliser le vocabulaire géométrique approprié.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Reconnaitre, nommer et décrire le carré, le rectangle, le triangle, le triangle rectangle et le losange.",
+   "indices": "figures losange",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Connaitre les propriétés des angles et les égalités de longueur pour les carrés, les rectangles et les losanges.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-04",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Reproduire ou construire un carré, un rectangle, un triangle, un triangle rectangle et un cercle ou des assemblages de ces figures sur tout support (papier quadrillé ou pointé ou papier uni), avec une règle graduée, une équerre ou un compas.",
+   "indices": "reproduction construction compas équerre",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-05",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Connaitre et utiliser le codage d'un angle droit et celui qui indique que des segments ont la même longueur.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-06",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Reconnaitre si une figure possède un ou plusieurs axes de symétrie en utilisant des pliages ou du papier calque.",
+   "indices": "symétrie axe",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-GP-07",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Espace et géométrie",
+   "sousDomaine": "La géométrie plane",
+   "libelle": "Compléter, sur une feuille quadrillée ou pointée, une figure simple pour la rendre symétrique par rapport à un axe donné.",
+   "indices": "symétrie compléter une figure",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-DO-01",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Produire un tableau ou un diagramme en barres pour présenter des données recueillies.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-DO-02",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Lire et interpréter les données d'un tableau à double entrée ou d'un diagramme en barres.",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "MA-CE2-DO-03",
+   "matiere": "Mathématiques",
+   "niveau": "CE2",
+   "domaine": "Organisation et gestion de données",
+   "sousDomaine": "Organisation et gestion de données",
+   "libelle": "Résoudre des problèmes en utilisant les données d'un tableau à double entrée ou d'un diagramme en barres.",
+   "indices": "problème tableau diagramme",
+   "aVerifier": true,
+   "source": "BO n°41 du 31/10/2024 — annexe 4"
+  },
+  {
+   "id": "FR-CP-IM-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Décoder et encoder 12 à 15 correspondances graphophonémiques (CGP) régulières, fréquentes et aisément prononçables.",
+   "repere": "En fin de période 1",
+   "indices": "son graphème phonème étude du code lettres syllabes décodage",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-IM-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Déchiffrer des syllabes, des mots puis des phrases en fonction de la progression de l'apprentissage des CGP.",
+   "repere": "En fin de période 1",
+   "indices": "déchiffrage combinatoire syllabes lecture de mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-IM-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Décoder et encoder de 25 à 30 CGP.",
+   "repere": "En milieu d'année",
+   "indices": "son graphème étude du code",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-IM-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Avoir pris conscience de la présence de lettres finales muettes et s'appuyer sur le sens des mots pour les déchiffrer correctement.",
+   "repere": "En milieu d'année",
+   "indices": "lettres muettes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-IM-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Mémoriser les mots fréquents et réguliers.",
+   "repere": "En milieu d'année",
+   "indices": "mots outils mots fréquents",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-IM-06",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Déchiffrer entre 15 et 30 mots par minute.",
+   "repere": "En milieu d'année",
+   "indices": "fluence",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-IM-07",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Décoder 30 mots par minute au minimum fin CP, sans préparation, 50 après préparation.",
+   "repere": "En fin d'année",
+   "indices": "fluence vitesse de lecture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-LV-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Oraliser les syllabes déchiffrées et encodées, puis les mots.",
+   "repere": "Dès le début de l'année",
+   "indices": "lecture à voix haute",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-LV-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Oraliser régulièrement les mots et phrases déchiffrés et encodés.",
+   "repere": "En cours d'année",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-LV-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "S'entrainer à lire des textes déchiffrables de manière à automatiser sa lecture.",
+   "repere": "En cours d'année",
+   "indices": "textes déchiffrables fluence",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-LV-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Lire après préparation un texte adapté à son niveau de lecture avec une vitesse de 30 mots par minute au minimum sans préparation, 50 après préparation.",
+   "repere": "En fin d'année",
+   "indices": "fluence",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-LV-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Identifier les marques de ponctuation et les prendre en compte sur un texte préparé.",
+   "repere": "En fin d'année",
+   "indices": "ponctuation lecture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-LV-06",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Amorcer une lecture expressive.",
+   "repere": "En fin d'année",
+   "indices": "lecture expressive",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CT-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Dégager le sens global d'un texte entendu ou lu de façon autonome.",
+   "indices": "compréhension de texte histoire lecture compréhension",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CT-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Identifier les mots inconnus dans un texte et chercher à leur donner un sens.",
+   "indices": "mots inconnus vocabulaire du texte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CT-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Se repérer dans la chaine anaphorique (qui relie un nom à sa ou ses reprise(s) pronominale(s) ou à d'autres noms de sens équivalent).",
+   "indices": "substituts reprises pronoms qui est-ce personnages",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CT-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Comprendre ce qui est implicite (inférences simples).",
+   "indices": "inférences implicite lire entre les lignes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CT-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Justifier ses réponses par un retour au texte.",
+   "indices": "justifier retour au texte questionnaire",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CT-06",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Lire et comprendre en autonomie un texte narratif, informatif ou prescriptif d'une dizaine de lignes.",
+   "indices": "texte documentaire recette consigne récit",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DL-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Lire 5 à 10 œuvres complètes et variées issues du patrimoine et de la littérature de jeunesse (albums, romans, contes, fables, poèmes, pièces de théâtre et documentaires).",
+   "indices": "littérature album conte lecture suivie œuvre",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DL-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Repérer et reconnaitre des types de personnages.",
+   "indices": "personnages loup sorcière",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DL-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Aller vers les livres et être capable d'en choisir à titre personnel.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DL-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Relier ses lectures à son expérience personnelle, être en mesure d'établir des liens entre ses différentes lectures (mise en réseau).",
+   "indices": "réseau littéraire",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DL-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Fréquenter régulièrement des lieux de lecture et se familiariser avec eux, rencontrer des acteurs du livre.",
+   "indices": "bibliothèque BCD médiathèque",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CU-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Apprendre à écrire en écriture cursive",
+   "libelle": "Apprendre à écrire en écriture cursive tous les graphèmes étudiés selon la progression en décodage.",
+   "indices": "graphisme écriture lettres cursives geste",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CU-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Apprendre à écrire en écriture cursive",
+   "libelle": "Apprendre à les enchainer, avec fluidité, avec d'autres lettres dans des syllabes, mots, phrases.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DI-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Encoder puis écrire sous dictée",
+   "libelle": "Encoder des syllabes simples puis des mots selon la progression des CGP.",
+   "repere": "Dès le début de l'année",
+   "indices": "encodage dictée de syllabes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DI-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Encoder puis écrire sous dictée",
+   "libelle": "Écrire des mots dictés avec des lettres muettes apprises (mettre en relation des morphogrammes lexicaux et grammaticaux).",
+   "repere": "Dès la fin de la 2e période",
+   "indices": "dictée lettres muettes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-DI-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Encoder puis écrire sous dictée",
+   "libelle": "Écrire sous la dictée des mots et des phrases.",
+   "repere": "En fin d'année",
+   "indices": "dictée",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CO-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Copier des syllabes simples puis des mots avec lettres muettes.",
+   "repere": "Dès le début de l'année",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CO-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Copier une phrase en lien avec les 12/15 correspondances graphophonémiques étudiées.",
+   "repere": "Dès la fin de la période 1",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CO-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Commencer à verbaliser et à utiliser des stratégies de copie pour dépasser la copie lettre à lettre : prise d'indices, mémorisation de mots ou groupes de mots.",
+   "repere": "Dès la fin de la période 1",
+   "indices": "stratégies de copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CO-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Commencer à savoir se relire après copie.",
+   "repere": "Dès la fin de la période 1",
+   "indices": "relecture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-CO-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Copier trois ou quatre phrases sans erreur et de façon lisible.",
+   "repere": "En fin d'année",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PE-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Écrire des graphèmes, des syllabes, des mots puis quelques phrases avec l'aide du professeur à partir des mots connus et déchiffrés. Les activités de dictées à l'adulte sont poursuivies.",
+   "repere": "Dès le début de l'année",
+   "indices": "production d'écrit dictée à l'adulte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PE-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Produire des écrits courts porteurs de sens, d'une à cinq lignes, en articulation avec l'apprentissage de la lecture.",
+   "repere": "Dès la 2e période",
+   "indices": "production d'écrit rédaction phrases",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PE-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "S'appuyer sur les textes de lecture pour les transformer sur quelques points seulement (écrire à la façon de, ajouter un épisode, etc.).",
+   "repere": "Dès la 2e période",
+   "indices": "écrire à la manière de écrire la suite ajouter un épisode conte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PE-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Commencer à acquérir une méthodologie de production écrite : planification, mise en mots avec vigilance orthographique, relectures et révisions.",
+   "repere": "En fin d'année",
+   "indices": "brouillon révision",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PE-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Repérer les dysfonctionnements de son texte par la relecture à voix haute du professeur ou grâce à des outils d'aide construits à cet effet.",
+   "repere": "En fin d'année",
+   "indices": "réécriture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OE-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Oral",
+   "sousDomaine": "Écouter pour comprendre",
+   "libelle": "Comprendre un message entendu de quelques minutes et mémoriser quelques informations importantes.",
+   "indices": "écoute compréhension orale lecture offerte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OD-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "Mener une brève production orale pour rapporter, raconter, décrire ou expliquer, en utilisant quelques organisateurs du discours et en mobilisant le lexique appris.",
+   "indices": "raconter décrire expliquer oral",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OD-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "S'écouter pour progresser et proposer des reformulations.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OD-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "Oraliser un texte mémorisé ou préparé en tenant compte de son auditoire.",
+   "indices": "poésie récitation dire un poème",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OX-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Oral",
+   "sousDomaine": "Participer à des échanges",
+   "libelle": "Participer aux échanges en respectant les règles, en écoutant les autres et en donnant son avis.",
+   "indices": "débat échange quoi de neuf conseil",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OX-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Oral",
+   "sousDomaine": "Participer à des échanges",
+   "libelle": "Prendre conscience des écarts de niveau de langue selon les situations de communication.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-EN-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans tous les enseignements",
+   "libelle": "Enrichir en contexte le vocabulaire appris au cycle 1.",
+   "indices": "vocabulaire lexique",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-EN-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans tous les enseignements",
+   "libelle": "Être sensible, sans en apprendre les concepts, à la polysémie et à la différence entre sens propre et sens figuré.",
+   "indices": "polysémie sens figuré",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-EN-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans tous les enseignements",
+   "libelle": "Commencer à mobiliser l'ordre alphabétique pour utiliser un dictionnaire adapté (papier ou numérique).",
+   "indices": "ordre alphabétique dictionnaire",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-RE-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Constituer des répertoires de mots par thème, par classe grammaticale, par famille de mots, par analogies morphologiques.",
+   "indices": "champ lexical famille de mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-RE-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Savoir proposer et justifier une catégorisation du corpus de mots étudié.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-RE-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Savoir trouver des synonymes et des antonymes.",
+   "indices": "synonymes contraires antonymes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-RM-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Réemployer et mémoriser le vocabulaire appris en maternelle.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-RM-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Réemployer et mémoriser les expressions et les mots appris en fonction de contraintes de production orale ou écrite.",
+   "indices": "réemploi",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-RM-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Percevoir la différence entre deux niveaux de langue et choisir le plus adapté à la situation.",
+   "indices": "niveaux de langue",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OL-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe lexicale",
+   "libelle": "Mémoriser l'orthographe des mots réguliers fréquemment rencontrés et du lexique le plus couramment employé et pouvoir les écrire sous la dictée, en lien avec les correspondances graphophonémiques (CGP) étudiées.",
+   "indices": "mots à apprendre orthographe lexicale",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OL-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe lexicale",
+   "libelle": "Identifier et nommer les accents.",
+   "indices": "accents",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OL-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe lexicale",
+   "libelle": "Connaitre la valeur sonore de certaines lettres (s – c – g) et la composition de certains graphèmes selon la lettre qui suit (an/am, en/em, on/om, in/im), en fonction du contexte et dans des mots fréquemment rencontrés.",
+   "indices": "m devant m b p valeur de la lettre s c g",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OL-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe lexicale",
+   "libelle": "Être capable de comprendre la présence d'une lettre muette finale à l'aide d'un mot de la même famille : chat/chaton, gros/grossir, etc.",
+   "indices": "lettre muette finale",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PH-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "S'approprier progressivement la notion de phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens.",
+   "indices": "la phrase majuscule point",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PH-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Comprendre que certains éléments (sujet/verbe et déterminants/noms/adjectifs) fonctionnent ensemble et constituent un système.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PH-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "S'appuyer sur la ponctuation pour reconnaitre les trois types de phrases (déclarative, interrogative et impérative).",
+   "indices": "types de phrases",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PH-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Reconnaitre les formes négative et exclamative.",
+   "indices": "phrase négative",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-PH-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Constituer des corpus par classe de mots : noms, verbes, déterminants, adjectifs, pronoms personnels.",
+   "indices": "nature des mots classes grammaticales",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OG-01",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Comprendre les notions de masculin et de féminin.",
+   "indices": "genre",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OG-02",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Comprendre les notions de singulier et de pluriel (plusieurs, plus qu'un).",
+   "indices": "nombre pluriel",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OG-03",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Se familiariser avec la notion de « chaine d'accords » (déterminant/nom/adjectif) en repérant et en identifiant les régularités des marques de genre et de nombre.",
+   "indices": "accords groupe nominal",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OG-04",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "S'initier à l'identification de la relation sujet-verbe à partir du sens et de l'observation des effets des transformations liées aux temps et aux personnes.",
+   "indices": "sujet verbe",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OG-05",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Observer les différentes formes verbales fréquentes et régulières.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CP-OG-06",
+   "matiere": "Français",
+   "niveau": "CP",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Apprendre à conjuguer être et avoir au présent de l'indicatif et commencer à les mobiliser à l'écrit.",
+   "indices": "conjugaison être avoir présent",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-IM-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Automatiser le décodage des correspondances graphophonémiques (CGP) apprises au CP.",
+   "repere": "Tout au long de l'année",
+   "indices": "décodage sons étude du code",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-IM-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Décoder toutes les CGP y compris les plus complexes.",
+   "repere": "En fin d'année",
+   "indices": "sons complexes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-IM-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Avoir mémorisé l'ensemble des CGP dans tous les types d'écriture, en particulier celles des sons proches (en encodage et décodage).",
+   "repere": "En fin d'année",
+   "indices": "sons proches confusions",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-IM-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Identifier directement l'ensemble des mots courants et déchiffrer avec exactitude les mots nouveaux dont le décodage n'a pas encore été automatisé.",
+   "repere": "En fin d'année",
+   "indices": "lecture de mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-LV-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Lire un texte adapté à son niveau de lecture avec une vitesse de 70 mots par minute.",
+   "repere": "En fin d'année",
+   "indices": "fluence vitesse de lecture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-LV-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Lire des textes narratifs, documentaires et prescriptifs en respectant tous les signes de ponctuation et les groupes de souffle.",
+   "repere": "En fin d'année",
+   "indices": "lecture à voix haute ponctuation groupes de souffle",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-LV-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Lire de manière expressive.",
+   "repere": "En fin d'année",
+   "indices": "lecture expressive",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CT-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Dégager le sens global d'un texte lu, de façon autonome, à la suite d'une séance dédiée à la compréhension.",
+   "indices": "compréhension de texte lecture compréhension résumer donner un titre",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CT-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Développer des stratégies pour élucider le sens des mots et des expressions inconnus.",
+   "indices": "mots inconnus dictionnaire contexte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CT-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Se repérer dans la chaine anaphorique (qui relie un nom à sa ou ses reprise(s) pronominale(s) ou à d'autres noms de sens équivalent) et s'appuyer sur le sens du texte pour résoudre des ambigüités.",
+   "indices": "substituts reprises pronoms",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CT-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples.",
+   "indices": "inférences implicite",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CT-05",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Justifier ses réponses par un retour au texte.",
+   "indices": "justifier",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CT-06",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Lire et comprendre en autonomie un texte narratif, informatif ou prescriptif d'une quinzaine de lignes.",
+   "indices": "texte documentaire recette consigne récit",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-DL-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Lire 5 à 10 œuvres complètes et variées issues du patrimoine et de la littérature de jeunesse (albums, romans, contes, fables, poèmes, pièces de théâtre et documentaires).",
+   "indices": "littérature lecture suivie œuvre album roman conte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-DL-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Se familiariser aux différents genres et types de textes.",
+   "indices": "genres conte fable poème",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-DL-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Faire preuve d'initiative dans ses lectures personnelles en empruntant des livres en fonction de ses gouts.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-DL-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Relier ses lectures à son expérience personnelle, être en mesure d'établir des liens entre ses différentes lectures (mise en réseau).",
+   "indices": "réseau littéraire",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CU-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Apprendre à écrire en écriture cursive",
+   "libelle": "Mémoriser le tracé normé et la transcription de toutes les lettres minuscules scriptes en lettres minuscules cursives.",
+   "repere": "Dès la période 1",
+   "indices": "écriture graphisme",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CU-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Apprendre à écrire en écriture cursive",
+   "libelle": "Reconnaitre les lettres dans les quatre écritures : minuscules (scripte et cursive), majuscules (scripte ou cursive).",
+   "repere": "À partir de la période 2",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CU-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Apprendre à écrire en écriture cursive",
+   "libelle": "Apprendre le tracé normé des lettres majuscules cursives par familles de gestes.",
+   "repere": "À partir de la période 2",
+   "indices": "majuscules cursives écriture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-DI-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Encoder puis écrire sous dictée",
+   "libelle": "Orthographier correctement les mots fréquents, réguliers puis irréguliers.",
+   "indices": "dictée mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-DI-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Encoder puis écrire sous dictée",
+   "libelle": "Réaliser des accords en genre et en nombre dans le groupe nominal (article, nom, adjectif) et dans le groupe verbal (marque de pluriel des verbes = nt).",
+   "indices": "dictée accords",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CO-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Automatiser le geste d'écriture cursive par la copie de textes en temps limité.",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CO-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Acquérir des stratégies de copie et en mesurer l'efficacité.",
+   "indices": "stratégies de copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CO-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Copier quatre à cinq phrases courtes.",
+   "repere": "À l'issue de la période 1",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CO-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Copier cinq ou six lignes sans erreur.",
+   "repere": "À partir de la période 3",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-CO-05",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Recopier sans effort une dizaine de lignes en respectant la ponctuation et la mise en page.",
+   "repere": "À la fin de l'année",
+   "indices": "copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PE-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Rédiger une phrase simple à partir d'une phrase prototypique, en changeant un puis plusieurs mots.",
+   "repere": "Dès les premières semaines",
+   "indices": "production d'écrit gammes d'écriture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PE-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Écrire un texte court de une à trois phrases.",
+   "repere": "Dès la période 1",
+   "indices": "production d'écrit rédaction",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PE-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Insérer des connecteurs pour rendre cohérent l'enchainement de plusieurs phrases.",
+   "repere": "Au cours des périodes 1 à 5",
+   "indices": "connecteurs d'abord puis enfin",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PE-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Retravailler un texte (issu de lecture et/ou d'écriture) en fonction d'une ou deux contraintes d'écriture.",
+   "indices": "réécriture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PE-05",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Continuer à acquérir une méthodologie de production écrite : planification, mise en mots avec vigilance orthographique, révision après retours immédiats du professeur.",
+   "indices": "brouillon révision",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PE-06",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Écrire un texte de six ou sept phrases maximum en assurant la cohérence syntaxique et logique du texte produit.",
+   "repere": "En fin d'année",
+   "indices": "production d'écrit récit écrire la suite d'une histoire inventer une fin conte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OE-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Oral",
+   "sousDomaine": "Écouter pour comprendre",
+   "libelle": "Maintenir une attention active pendant quelques minutes pour repérer, mémoriser, classer ou ordonner les informations importantes entendues à l'oral.",
+   "indices": "écoute compréhension orale",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OD-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "Utiliser à l'oral l'ensemble des temps verbaux pour raconter, décrire, expliquer, comparer ou exposer.",
+   "indices": "raconter exposé oral",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OD-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "Utiliser les critères définis pour évaluer sa prestation ou celle des autres et progresser dans la production de différents types de discours.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OX-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Oral",
+   "sousDomaine": "Participer à des échanges",
+   "libelle": "Respecter le propos au cours des échanges au sein d'un groupe.",
+   "indices": "débat échange",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OX-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Oral",
+   "sousDomaine": "Participer à des échanges",
+   "libelle": "Adapter le registre de langue utilisé (familier, courant, soutenu) à la situation de communication proposée : conversation entre pairs, dialogue avec un adulte connu, une personnalité inconnue, etc.",
+   "indices": "registre de langue jeux de rôle",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-EN-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Enrichir les répertoires constitués au CP en y ajoutant notamment des expressions ou locutions.",
+   "indices": "vocabulaire expressions",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-EN-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Automatiser l'utilisation de différentes formulations, associées à un même réseau, en contexte.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-EN-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "S'appuyer sur la morphologie des mots pour en trouver le sens.",
+   "indices": "préfixes suffixes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-EN-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Prendre l'habitude de consulter des articles de dictionnaire adapté.",
+   "indices": "dictionnaire",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-RE-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Percevoir de grandes catégories et hiérarchiser les termes génériques, de base et spécifiques.",
+   "indices": "mots génériques catégories",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-RE-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Percevoir les niveaux de langue familier, courant et soutenu.",
+   "indices": "niveaux de langue",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-RE-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Comprendre la différence entre sens propre/sens figuré.",
+   "indices": "sens propre sens figuré expressions",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-RE-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Trier et apparier les mots et leurs dérivés en fonction des préfixes et suffixes identifiés.",
+   "indices": "préfixes suffixes famille de mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-RM-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Mobiliser les mots rencontrés en contexte en fonction des lectures et des activités conduites pour mieux parler, mieux comprendre et mieux écrire.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-RM-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Utiliser les relations établies entre les mots depuis le cycle 1 (champ lexical, classe grammaticale, morphologie, niveau de langue) pour varier et adapter son expression.",
+   "indices": "synonymes éviter les répétitions",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OL-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "Mémoriser l'orthographe des mots réguliers et irréguliers fréquemment rencontrés et du lexique le plus couramment employé.",
+   "indices": "mots invariables mots à apprendre",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OL-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "Tenir compte des accents.",
+   "indices": "accents",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OL-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "Classer par analogie et mémoriser les mots les plus fréquents comportant des graphèmes à prononciation variable : s prononcé –ss ou –z, c prononcé –ss ou –k, g prononcé –j ou –g.",
+   "indices": "valeur de la lettre s c g",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OL-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "Être capable d'anticiper une lettre muette finale à l'aide d'un mot de la même famille : blanc/blanche, sang/sanguin, etc.",
+   "indices": "lettre muette finale",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PH-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Identifier la phrase simple, en distinguer les principaux constituants et les nommer : groupe sujet (GS), verbe et compléments sans distinguer ces derniers entre eux.",
+   "indices": "sujet verbe compléments la phrase",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PH-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Reconnaitre et utiliser les trois types de phrases, en lien avec la ponctuation : déclarative, interrogative et impérative.",
+   "indices": "types de phrases",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PH-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Reconnaitre les formes négatives et exclamatives et savoir effectuer des transformations.",
+   "indices": "forme négative",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-PH-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Différencier et nommer les principales classes de mots : le déterminant, le nom commun, le nom propre, l'adjectif, le verbe, le pronom personnel sujet.",
+   "indices": "nature des mots classes grammaticales nom adjectif déterminant",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OG-01",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Reconnaitre le GN (déterminant/nom/adjectif) et, en écoutant des transformations de phrases à l'oral puis en les observant à l'écrit, comprendre le lien entre le déterminant, le nom et l'adjectif dans la « chaine d'accords ».",
+   "indices": "groupe nominal accords genre nombre",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OG-02",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Identifier la relation sujet-verbe à partir de l'observation des effets des transformations liées au changement de temps et de personne dans des situations simples (groupe sujet + verbe).",
+   "indices": "accord sujet verbe",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OG-03",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Identifier le radical et la terminaison d'un verbe du premier groupe conjugué et trouver son infinitif.",
+   "indices": "infinitif radical terminaison",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE1-OG-04",
+   "matiere": "Français",
+   "niveau": "CE1",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Apprendre à conjuguer au présent, à l'imparfait, au futur puis au passé composé de l'indicatif être et avoir et les verbes du premier groupe.",
+   "indices": "conjugaison présent imparfait futur passé composé",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-IM-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Avoir automatisé toutes les correspondances graphophonémiques (CGP).",
+   "indices": "décodage sons",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-IM-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Lire un texte nouveau en s'appuyant sur un décodage rapide.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-IM-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Automatiser la lecture des mots.",
+   "indices": "fluence lecture de mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-IM-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Identifier les mots de manière de plus en plus aisée",
+   "libelle": "Repérer les lettres muettes et décoder les mots inconnus en conservant une vitesse de lecture correspondant aux objectifs de fin d'année.",
+   "indices": "lettres muettes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-LV-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Lire un texte adapté à son niveau de lecture avec une vitesse de 90 mots par minute.",
+   "indices": "fluence vitesse de lecture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-LV-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Lire un texte en respectant l'ensemble des marques de ponctuation et les liaisons.",
+   "indices": "lecture à voix haute ponctuation liaisons",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-LV-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Lire à voix haute",
+   "libelle": "Manifester sa compréhension par une lecture expressive qui respecte la structure du texte, de la phrase et le sens.",
+   "indices": "lecture expressive théâtre",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Lire et dégager le sens d'un texte narratif, poétique, documentaire ou théâtral, lu en autonomie ou lu par un adulte en s'appuyant sur les caractéristiques de ces textes.",
+   "indices": "compréhension de texte lecture compréhension résumer",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Adopter une posture active par rapport au vocabulaire inconnu.",
+   "indices": "mots inconnus",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Se repérer dans la chaine anaphorique (qui relie un nom à sa ou ses reprise(s) pronominale(s) ou à d'autres noms de sens équivalent) et s'appuyer sur le sens du texte pour résoudre des ambigüités.",
+   "indices": "substituts reprises pronoms",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Différencier le type narratif du type informatif et prescriptif.",
+   "indices": "types de textes documentaire récit",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-05",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Comprendre ce qui est implicite (inférences) en s'appuyant sur des indices explicites et sur ses propres connaissances.",
+   "indices": "inférences implicite",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-06",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Revenir au texte pour identifier et comprendre les éléments complexes.",
+   "indices": "retour au texte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CT-07",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Comprendre un texte",
+   "libelle": "Lire et comprendre en autonomie un texte narratif, informatif ou prescriptif d'une vingtaine de lignes.",
+   "indices": "lecture autonome",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-DL-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Lire de manière autonome 5 à 10 œuvres complètes et variées issues du patrimoine et de la littérature de jeunesse (albums, romans, contes, fables, poèmes, pièces de théâtre et documentaires).",
+   "indices": "littérature lecture suivie œuvre album roman conte",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-DL-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Relier ses lectures à son expérience personnelle, être en mesure d'établir des liens entre ses différentes lectures (mise en réseau).",
+   "indices": "réseau littéraire carnet de lecteur",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-DL-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Lecture",
+   "sousDomaine": "Devenir lecteur",
+   "libelle": "Fréquenter des lieux de lecture régulièrement et rencontrer des acteurs du livre.",
+   "indices": "bibliothèque",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CU-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Apprendre à écrire en écriture cursive",
+   "libelle": "Automatiser l'écriture de toutes les lettres minuscules et majuscules en cursive.",
+   "repere": "Dès la période 1",
+   "indices": "écriture graphisme majuscules",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-DI-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Encoder puis écrire sous dictée",
+   "libelle": "Orthographier correctement les mots fréquents, réguliers et irréguliers et des phrases selon les accords étudiés dans le cadre de dictées.",
+   "repere": "À la fin de l'année",
+   "indices": "dictée orthographe accords",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-CO-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Copier et acquérir des stratégies de copie",
+   "libelle": "Copier une dizaine de lignes sans erreur en conjuguant vitesse et exactitude et en respectant les mises en page complexes.",
+   "repere": "En fin d'année",
+   "indices": "copie stratégies de copie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PE-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Écrire pour transmettre un message, une émotion, une information, etc., à un destinataire.",
+   "indices": "production d'écrit lettre message",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PE-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Rédiger quelques phrases qui permettent d'entrainer les automatismes appris en grammaire et orthographe.",
+   "indices": "gammes d'écriture",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PE-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Écrire un texte d'une dizaine de lignes de différents types et relevant des différents enseignements : respecter la syntaxe, les règles orthographiques étudiées, réemployer un lexique précis et prendre en compte des contraintes d'écriture.",
+   "indices": "production d'écrit récit rédaction texte écrire la suite d'une histoire inventer une fin conte dialogue poème",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PE-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Écriture",
+   "sousDomaine": "Produire des écrits",
+   "libelle": "Relire son texte méthodiquement.",
+   "indices": "relecture révision",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OE-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Oral",
+   "sousDomaine": "Écouter pour comprendre",
+   "libelle": "Repérer, mémoriser et relier entre elles plusieurs informations importantes pour construire la cohérence d'un message entendu de plus en plus long et complexe (5 minutes maximum), en évaluant son degré de compréhension.",
+   "indices": "écoute compréhension orale",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OD-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "Mener une production orale de plus en plus longue et structurée pour raconter, expliquer, argumenter, justifier.",
+   "indices": "exposé oral argumenter",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OD-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Oral",
+   "sousDomaine": "Dire pour être compris",
+   "libelle": "Maintenir l'intérêt de son auditoire lors des différentes prestations orales.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OX-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Oral",
+   "sousDomaine": "Participer à des échanges",
+   "libelle": "Tenir compte de ce qui a déjà été dit lors des interventions au sein d'un groupe.",
+   "indices": "débat échange",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OX-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Oral",
+   "sousDomaine": "Participer à des échanges",
+   "libelle": "Utiliser un registre de langue et adopter des postures adaptées aux situations proposées (jeux de rôles).",
+   "indices": "registre de langue",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-EN-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Enrichir les répertoires constitués au CP et au CE1 en y ajoutant notamment des expressions ou des locutions.",
+   "indices": "vocabulaire expressions",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-EN-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Automatiser l'utilisation de différentes formulations, associées à un réseau, en contexte.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-EN-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Comprendre le lien sémantique entre sens propre et sens figuré dans les cas les plus fréquents.",
+   "indices": "sens propre sens figuré",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-EN-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "S'appuyer sur la morphologie des mots pour en trouver le sens.",
+   "indices": "préfixes suffixes",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-EN-05",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Enrichir son vocabulaire dans toutes les disciplines",
+   "libelle": "Consulter avec aisance des articles de dictionnaire adapté pour y vérifier le sens supposé de mots rencontrés.",
+   "indices": "dictionnaire",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RE-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Enrichir les collections constituées au début du cycle avec des mots, des expressions et des associations fréquentes.",
+   "indices": "champ lexical",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RE-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Percevoir de grandes catégories et hiérarchiser les termes génériques de base et spécifiques.",
+   "indices": "mots génériques",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RE-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Savoir utiliser les niveaux de langue (familier, courant et soutenu) en fonction des situations et des interlocuteurs.",
+   "indices": "niveaux de langue",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RE-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Se constituer un répertoire lexical personnel qui pourra forger l'autonomie visée au cycle 3.",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RE-05",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Établir des relations entre les mots",
+   "libelle": "Trier et apparier des mots et leurs dérivés en fonction des préfixes et suffixes identifiés.",
+   "indices": "préfixes suffixes famille de mots dérivation",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RM-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Employer à bon escient et rigoureusement les mots étudiés, en référence à leur contexte d'emploi et leur éventuelle polysémie.",
+   "indices": "polysémie",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RM-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Comprendre la différence entre sens propre/sens figuré.",
+   "indices": "sens propre sens figuré",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RM-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Changer de niveau de langue selon les situations.",
+   "indices": "niveaux de langue",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-RM-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Réemployer le vocabulaire étudié",
+   "libelle": "Automatiser la restitution des mots d'un corpus étudié (fluence verbale).",
+   "indices": "fluence verbale",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OL-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "Écrire correctement sous la dictée les mots réguliers et irréguliers fréquemment rencontrés.",
+   "indices": "mots invariables mots à apprendre dictée",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OL-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "Tenir compte des accents.",
+   "indices": "accents",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OL-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Vocabulaire",
+   "sousDomaine": "Mémoriser l'orthographe des mots",
+   "libelle": "S'appuyer sur des critères morphologiques (radical, préfixe et suffixe) et analogiques pour orthographier correctement les mots.",
+   "indices": "orthographe lexicale famille de mots",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PH-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Identifier la phrase simple et reconnaitre ses principaux constituants : le groupe sujet, le verbe et les compléments sans distinguer ces derniers entre eux.",
+   "indices": "sujet verbe compléments la phrase",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PH-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Reconnaitre et produire les trois types de phrases : déclarative, interrogative et impérative.",
+   "indices": "types de phrases",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PH-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Reconnaitre et produire les formes négative et exclamative.",
+   "indices": "forme négative",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PH-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Différencier et nommer les principales classes de mots : le déterminant, le nom commun, le nom propre, l'adjectif, le verbe, le pronom personnel sujet et l'adverbe.",
+   "indices": "nature des mots classes grammaticales adverbe",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-PH-05",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Se repérer dans la phrase simple",
+   "libelle": "Utiliser la ponctuation de fin de phrase (. ! ?) et reconnaitre les marques du discours rapporté (« … »).",
+   "indices": "ponctuation dialogue discours direct",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OG-01",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Repérer, comprendre et mettre en œuvre les marques d'accord au sein du groupe nominal.",
+   "indices": "accords groupe nominal pluriel féminin",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OG-02",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Identifier, dans des situations simples, la relation sujet-verbe.",
+   "indices": "accord sujet verbe",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OG-03",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Apprendre à conjuguer au présent, à l'imparfait, au futur et au passé composé de l'indicatif être et avoir, les verbes du premier groupe et les verbes irréguliers du 3e groupe (faire, aller, dire, venir, pouvoir, voir, vouloir, prendre).",
+   "indices": "conjugaison présent imparfait futur passé composé",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  },
+  {
+   "id": "FR-CE2-OG-04",
+   "matiere": "Français",
+   "niveau": "CE2",
+   "domaine": "Grammaire et orthographe",
+   "sousDomaine": "Découvrir, comprendre et mettre en œuvre l'orthographe grammaticale",
+   "libelle": "Identifier le radical et la terminaison d'un verbe conjugué au programme et trouver son infinitif.",
+   "indices": "infinitif radical terminaison",
+   "source": "BO n°41 du 31/10/2024 — annexe 3"
+  }
+ ]
+}

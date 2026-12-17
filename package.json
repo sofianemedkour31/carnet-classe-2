@@ -1,0 +1,13 @@
+{
+  "name": "carnet-de-classe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tableau de bord enseignant : cahier journal avec suggestion des compétences du programme (cycle 2) via l'API Albert (DINUM). Aucune dépendance.",
+  "scripts": {
+    "dev": "node server/dev.js",
+    "referentiel": "node scripts/build-referentiel.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
