@@ -1,6 +1,7 @@
 // Élèves, profils et carnets de suivi : modèle et fonctions pures (aucun accès au DOM ni au stockage).
 // Une seule liste d'élèves pour toute l'application : élèves de la classe et élèves du dispositif ULIS
 // (un élève peut être les deux). L'emploi du temps ULIS lit les élèves marqués `ulis`.
+import { PERIODES_PRESENCES } from './presences.js';
 
 const uid = () => Math.random().toString(36).slice(2, 9);
 
@@ -53,6 +54,11 @@ export function normaliserEleve(x = {}) {
     carnet: { objectifs: [], bilans: {}, ...(x.carnet || {}) },
   };
   if (x.exemple) e.exemple = true;
+  if (x.tempsPartielParPeriode && typeof x.tempsPartielParPeriode === 'object') {
+    e.tempsPartielParPeriode = Object.fromEntries(PERIODES_PRESENCES
+      .filter((p) => typeof x.tempsPartielParPeriode[p] === 'boolean').map((p) => [p, x.tempsPartielParPeriode[p]]));
+  }
+  if (PERIODES_PRESENCES.includes(x.periodePresencesAffichee)) e.periodePresencesAffichee = x.periodePresencesAffichee;
   return e;
 }
 

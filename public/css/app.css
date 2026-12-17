@@ -952,3 +952,8 @@ body.impression-paysage .zone-impression { page: paysage; }
 .eps-periodes { flex-wrap: wrap; }
 .eps-compte { margin-left: 6px; border-radius: 12px; padding: 1px 5px; background: var(--indigo-pale); font-size: 11px; }
 .eps-vide { padding: 12px; background: var(--fond); border-radius: 8px; }
+.presences-par-periode { border-top: 1px solid var(--trait); margin: 12px 0; padding-top: 4px; min-width: 0; }
+.presences-periodes { flex-wrap: wrap; max-width: 100%; }
+.presences-par-periode > .interrupteur { margin: 8px 0; }
+.presences-par-periode > .btn { margin: 4px 8px 4px 0; }
+button[data-presence-confirmer] { white-space: normal; text-align: center; }

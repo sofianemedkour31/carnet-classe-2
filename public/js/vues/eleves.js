@@ -1,13 +1,15 @@
 // Élèves : une seule liste pour la classe et le dispositif ULIS, avec un profil d'accompagnement
 // (points d'appui, obstacles, besoins, adaptations, plan, AESH) et des observations datées.
-// Tout reste dans ce navigateur. Rien de cet écran n'est envoyé à Albert.
+// Carnet conservé localement et synchronisé dans Drive si connecté. Rien de cet écran n'est envoyé à Albert.
 
 import { etat, maj, eleve, ulisEtat } from '../store.js';
 import { esc, modale, toast, isoDate, fmtDuree, dateCourte } from '../util.js';
 import { icone } from '../icones.js';
 import { periodeDe, periodeProche } from '../periodes.js';
 import { nouvelEleve, nomComplet, DISPOSITIFS, ADAPTATIONS, resumePeriode, etatBilan, NIVEAUX } from '../eleves.js';
-import { totauxEleve, JOURS_ULIS } from '../ulis.js';
+import { totauxEleve } from '../ulis.js';
+import { estTempsPartiel } from '../presences.js';
+import { renduPresences, brancherPresences } from './presences.js';
 
 let filtre = 'tous';
 let recherche = '';
@@ -21,7 +23,7 @@ function badges(e) {
     e.dansClasse ? '<span class="badge b-classe">Ma classe</span>' : '',
     e.ulis ? `<span class="badge b-ulis">ULIS${e.classeId ? ` · ${esc(nomClasseRef(e.classeId))}` : ''}</span>` : '',
     e.dispositif && !(e.ulis && e.dispositif === 'PPS') ? `<span class="badge b-plan">${esc(e.dispositif)}</span>` : e.ulis ? '<span class="badge b-plan">PPS</span>' : '',
-    e.tempsPartiel && e.ulis ? '<span class="badge b-tp">temps partiel</span>' : '',
+    estTempsPartiel(e, etat.ulis.periode) && e.ulis ? `<span class="badge b-tp">temps partiel · P${etat.ulis.periode}</span>` : '',
     e.profil?.aesh ? `<span class="badge b-aesh">AESH ${e.profil.aesh === 'individuelle' ? 'indiv.' : 'mutu.'}</span>` : '',
   ].join('');
 }
@@ -49,7 +51,7 @@ function rendreListe() {
   <div class="ug-barre">
     <div class="segments" role="group" aria-label="Filtrer">${[['tous', 'Tous'], ['classe', 'Ma classe'], ['ulis', 'Dispositif ULIS']].map(([k, l]) => `<button type="button" data-filtre="${k}" class="${filtre === k ? 'actif' : ''}">${l} <small>${n[k]}</small></button>`).join('')}</div>
     <input class="recherche-eleve" type="search" placeholder="Chercher un élève…" value="${esc(recherche)}" data-recherche aria-label="Chercher un élève">
-    <span class="note marge-auto">${icone('verrou', 14)} Ces données restent sur cet appareil.</span>
+    <span class="note marge-auto">${icone('verrou', 14)} Données privées du carnet.</span>
   </div>
   <div class="carte carte-table">
     <table class="tab-totaux tab-eleves">
@@ -72,7 +74,7 @@ function rendreListe() {
     <h2>Aucun élève pour l’instant</h2>
     <p>Une seule liste pour ta classe et le dispositif ULIS : un élève peut appartenir aux deux. Les élèves ULIS sont repris dans l’emploi du temps du dispositif et ont un carnet de suivi de leur projet individuel.</p>
     <div class="boutons"><button class="btn btn-primaire" data-ajout-liste>${icone('copier', 15)} Coller une liste de prénoms</button><button class="btn" data-ajout-eleve>${icone('plus', 15)} Un élève</button></div>
-    <p class="note">${icone('verrou', 14)} Ces informations restent sur cet appareil et ne sont jamais envoyées à Albert.</p>
+    <p class="note">${icone('verrou', 14)} Ces informations sont enregistrées dans le carnet et synchronisées dans Drive si connecté. Elles ne sont jamais envoyées à Albert.</p>
   </div>`}`;
 }
 
@@ -84,7 +86,7 @@ function ajouterListe() {
         <label class="champ"><span>Appartenance</span><select data-groupe><option value="classe">Ma classe</option><option value="ulis">Dispositif ULIS</option><option value="deux">Les deux</option></select></label>
         <label class="champ"><span>Niveau</span><select data-niveau>${NIV.map((n) => `<option ${n === etat.reglages.niveau ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
       </div>
-      <div class="modale-pied"><span class="note">${icone('verrou', 14)} Reste sur cet appareil.</span><button class="btn btn-primaire" data-ok>Ajouter</button></div>`,
+      <div class="modale-pied"><span class="note">${icone('verrou', 14)} Enregistré dans le carnet.</span><button class="btn btn-primaire" data-ok>Ajouter</button></div>`,
     onMonte(racine, fermer) {
       racine.querySelector('[data-ok]').addEventListener('click', () => {
         const lignes = racine.querySelector('[data-noms]').value.split('\n').map((l) => l.trim()).filter(Boolean);
@@ -126,7 +128,7 @@ function rendreFiche(id) {
       <button class="btn-icone btn-danger-ico" data-suppr-eleve aria-label="Supprimer l’élève">${icone('poubelle', 16)}</button>
     </div>
   </div>
-  <p class="bandeau-local">${icone('verrou', 15)} Fiche conservée uniquement sur cet appareil (et dans tes exports). Elle n’est jamais envoyée à Albert ; pour un bilan, seules les notes du carnet partent, prénoms remplacés.</p>
+  <p class="bandeau-local">${icone('verrou', 15)} Fiche enregistrée dans le carnet, avec une copie locale et une synchronisation Drive si connecté. Elle n’est jamais envoyée à Albert ; pour un bilan, seules les notes du carnet partent, prénoms remplacés.</p>
 
   <div class="fiche-eleve">
     <div class="fe-col">
@@ -145,15 +147,9 @@ function rendreFiche(id) {
         <div class="fe-ulis">
           <div class="ligne-champs">
             <label class="champ"><span>Classe de référence</span><select data-e="classeId"><option value="">—</option>${etat.ulis.classes.map((c) => `<option value="${c.id}" ${c.id === e.classeId ? 'selected' : ''}>${esc(c.nom)}</option>`).join('')}</select></label>
-            <div class="champ"><span>Temps de scolarisation</span><label class="interrupteur"><input type="checkbox" data-bool="tempsPartiel" ${e.tempsPartiel ? 'checked' : ''}> Temps partiel</label></div>
           </div>
           ${etat.ulis.classes.length ? '' : '<p class="note">Les classes de référence se créent dans <a href="#/edt/ulis/parametres">les paramètres de l’emploi du temps ULIS</a>.</p>'}
-          ${e.tempsPartiel ? `<div class="sports"><p class="note">Présences à l’école (hors de ces plages, l’élève est absent) :</p>
-            ${e.presences.map((x, k) => `<div class="ligne-param sport"><span class="badge-presence">présent</span>
-              <select data-pres="${k}" data-k="jour">${JOURS_ULIS.map((j) => `<option ${j === x.jour ? 'selected' : ''}>${j}</option>`).join('')}</select>
-              <input type="time" data-pres="${k}" data-k="debut" value="${x.debut}"><span>→</span><input type="time" data-pres="${k}" data-k="fin" value="${x.fin}">
-              <button class="btn-icone btn-danger-ico" data-suppr-pres="${k}" aria-label="Supprimer">${icone('poubelle', 15)}</button></div>`).join('')}
-            <button class="btn btn-mini" data-ajout-pres>${icone('plus', 14)} Plage de présence</button></div>` : ''}
+          ${renduPresences(e, u)}
           <p class="fe-temps">Période ${u.periode} : <b>${t.RU ? fmtDuree(t.RU) : '0 h'}</b> en regroupement · <b>${t.CR ? fmtDuree(t.CR) : '0 h'}</b> de co-intervention en classe · <b>${t.AESH ? fmtDuree(t.AESH) : '0 h'}</b> avec l’AESH</p>
         </div>` : ''}
       </section>
@@ -229,6 +225,7 @@ export function brancher(racine, [id], rerendre) {
   }
 
   const modif = (fn, rendu = false) => maj((s) => { const e = s.eleves.find((x) => x.id === id); if (e) fn(e, s); }, { rendu });
+  brancherPresences(racine);
   racine.addEventListener('input', (ev) => {
     const el = ev.target, d = el.dataset;
     if (d.e && el.tagName !== 'SELECT') modif((e) => { e[d.e] = el.value; });
@@ -243,11 +240,9 @@ export function brancher(racine, [id], rerendre) {
         e[d.bool] = el.checked;
         if (d.bool === 'ulis' && el.checked && !e.dispositif) e.dispositif = 'PPS';
         if (d.bool === 'ulis' && !el.checked) s.ulis.creneaux.forEach((c) => { c.eleves = (c.eleves || []).filter((x) => x !== id); });
-        if (d.bool === 'tempsPartiel' && el.checked && !e.presences.length) e.presences = s.ulis.jours.map((j) => ({ id: uid(), jour: j, debut: s.ulis.journee.debut, fin: '12:00', periodes: [] }));
       }, true);
     }
     if (d.adapt !== undefined) modif((e) => { const set = new Set(e.profil.adaptations); el.checked ? set.add(d.adapt) : set.delete(d.adapt); e.profil.adaptations = [...set]; }, true);
-    if (d.pres !== undefined) modif((e) => { e.presences[Number(d.pres)][d.k] = el.value; });
   });
   racine.addEventListener('submit', (ev) => {
     ev.preventDefault();
@@ -264,8 +259,6 @@ export function brancher(racine, [id], rerendre) {
     if (!b) return;
     const d = b.dataset;
     if (d.supprObs) modif((e) => { e.observations = e.observations.filter((o) => o.id !== d.supprObs); }, true);
-    if ('ajoutPres' in d) modif((e, s) => { e.presences.push({ id: uid(), jour: s.ulis.jours[0], debut: s.ulis.journee.debut, fin: '12:00', periodes: [] }); }, true);
-    if (d.supprPres !== undefined) modif((e) => { e.presences.splice(Number(d.supprPres), 1); }, true);
     if ('voirEdt' in d) { maj((s) => { s.ulis.vue = { ...(s.ulis.vue || {}), mode: 'eleve', id }; }, { rendu: false }); location.hash = '#/edt/ulis'; }
     if ('supprEleve' in d && confirm('Supprimer définitivement cet élève, son profil et son carnet ?')) {
       maj((s) => { s.eleves = s.eleves.filter((x) => x.id !== id); s.ulis.creneaux.forEach((c) => { c.eleves = (c.eleves || []).filter((x) => x !== id); }); }, { rendu: false });

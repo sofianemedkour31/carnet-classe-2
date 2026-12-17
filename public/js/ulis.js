@@ -1,5 +1,6 @@
 // Emploi du temps du dispositif ULIS : modèle et moteur de contraintes.
 // Module pur (aucun accès au DOM ni au stockage) : testable sous Node, réutilisable partout.
+import { estTempsPartiel } from './presences.js';
 
 export const TYPES = {
   RU: { court: 'RU', libelle: 'Regroupement ULIS', couleur: '#CAEEFB', bord: '#0F9ED5' },
@@ -89,7 +90,7 @@ export function indisposEleve(u, eleve, p = u.periode) {
   for (const s of classe?.sport || []) {
     if (actifEn(s, p)) out.push({ jour: s.jour, debut: s.debut, fin: s.fin, motif: 'sport', texte: `${s.libelle || 'EPS'} de ${classe.nom}` });
   }
-  if (eleve.tempsPartiel) {
+  if (estTempsPartiel(eleve, p)) {
     for (const jour of u.jours) {
       const presences = (eleve.presences || []).filter((x) => x.jour === jour && actifEn(x, p)).sort((a, b) => min(a.debut) - min(b.debut));
       let t = min(u.journee.debut);

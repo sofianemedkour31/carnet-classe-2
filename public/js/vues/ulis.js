@@ -16,6 +16,8 @@ import { creerModele, modeleSVG, pictosChoisis, sourcePicto, imageSure, importer
 import { bibliothequePictos } from '../pictogrammes.js';
 import { renduBibliotheque, brancherBibliotheque } from './pictogrammes.js';
 import { PERIODES_EPS, sportsDePeriode, modifierSportPeriode, ajouterSportPeriode, supprimerSportPeriode } from '../eps.js';
+import { estTempsPartiel } from '../presences.js';
+import { renduPresences, brancherPresences } from './presences.js';
 import { exporterModeles } from '../ulis-export.js';
 
 const U = () => ulisEtat(); // élèves : liste commune de l'application (onglet Élèves)
@@ -152,7 +154,7 @@ function totaux(u, v, p) {
   return `<div class="ug-totaux">
     ${eleves.length && v.mode !== 'coordo' && v.mode !== 'aesh' ? `<section class="carte"><h3>Temps par élève · période ${p}</h3>
       <table class="tab-totaux"><thead><tr><th>Élève</th><th>Classe</th><th>RU</th><th>Classe de référence</th><th>Avec AESH</th><th>Santé extérieure</th></tr></thead><tbody>
-      ${eleves.map((e) => { const t = totauxEleve(u, e.id, p); return `<tr><td><strong>${esc(e.prenom)}</strong>${e.tempsPartiel ? ' <small class="tp">temps partiel</small>' : ''}</td><td>${esc(u.classes.find((c) => c.id === e.classeId)?.nom || '—')}</td><td>${fmt(t.RU)}</td><td>${fmt(t.CR)}</td><td>${fmt(t.AESH)}</td><td>${fmt(t.SOIN)}</td></tr>`; }).join('')}
+      ${eleves.map((e) => { const t = totauxEleve(u, e.id, p); return `<tr><td><strong>${esc(e.prenom)}</strong>${estTempsPartiel(e, p) ? ' <small class="tp">temps partiel</small>' : ''}</td><td>${esc(u.classes.find((c) => c.id === e.classeId)?.nom || '—')}</td><td>${fmt(t.RU)}</td><td>${fmt(t.CR)}</td><td>${fmt(t.AESH)}</td><td>${fmt(t.SOIN)}</td></tr>`; }).join('')}
       </tbody></table></section>` : ''}
     ${inter.length ? `<section class="carte"><h3>Temps des intervenants · période ${p}</h3>
       <table class="tab-totaux"><thead><tr><th>Intervenant</th><th>Planifié / semaine</th><th>Quotité</th></tr></thead><tbody>
@@ -435,7 +437,6 @@ function imprimer() {
 }
 
 // ───────────────────────── Paramètres ─────────────────────────
-const choixPeriodes = (liste = [], att) => `<span class="mini-periodes" title="Périodes concernées (aucune cochée = toute l’année)">${[1, 2, 3, 4, 5].map((i) => `<label><input type="checkbox" ${att} data-p="${i}" ${liste.includes(i) ? 'checked' : ''}>P${i}</label>`).join('')}</span>`;
 const selJour = (val, att) => `<select ${att}>${JOURS_ULIS.map((j) => `<option ${j === val ? 'selected' : ''}>${j}</option>`).join('')}</select>`;
 
 function periodeEps(classe, u) {
@@ -544,15 +545,11 @@ function rendreParametres() {
 
     <section class="carte">
       <h2>Élèves du dispositif</h2>
-      <p class="note">Ce sont les mêmes élèves que dans l’onglet <a href="#/eleves">Élèves</a> (profil, carnet de suivi). Prénom ou initiales : ces informations restent sur cet ordinateur et ne sont jamais envoyées à Albert.</p>
+      <p class="note">Ce sont les mêmes élèves que dans l’onglet <a href="#/eleves">Élèves</a> (profil, carnet de suivi). Les présences par période sont communes aux deux écrans et synchronisées dans Drive avec le carnet. Ces informations ne sont jamais envoyées à Albert.</p>
       ${u.eleves.map((e, i) => `<div class="bloc-eleve">
         <div class="ligne-param"><input class="lp-nom" data-eleve-i="${i}" data-k="prenom" value="${esc(e.prenom)}" placeholder="Prénom"><select data-eleve-i="${i}" data-k="classeId"><option value="">Classe de référence…</option>${u.classes.map((cl) => `<option value="${cl.id}" ${cl.id === e.classeId ? 'selected' : ''}>${esc(cl.nom)}</option>`).join('')}</select>
-          <label class="interrupteur"><input type="checkbox" data-tp="${i}" ${e.tempsPartiel ? 'checked' : ''}> Temps partiel</label>
           <a class="btn btn-mini" href="#/eleves/${e.id}">Fiche</a><button class="btn-icone btn-danger-ico" data-suppr-eleve="${i}" aria-label="Retirer l’élève du dispositif">${icone('poubelle', 15)}</button></div>
-        ${e.tempsPartiel ? `<div class="sports"><p class="note">Présences à l’école (hors de ces plages, l’élève est absent) :</p>${(e.presences || []).map((pr, k) => `<div class="ligne-param sport">
-          <span class="badge-presence">présent</span>${selJour(pr.jour, `data-pres="${i}|${k}" data-k="jour"`)}<input type="time" data-pres="${i}|${k}" data-k="debut" value="${pr.debut}"><span>→</span><input type="time" data-pres="${i}|${k}" data-k="fin" value="${pr.fin}">${choixPeriodes(pr.periodes, `data-pres-p="${i}|${k}"`)}
-          <button class="btn-icone btn-danger-ico" data-suppr-pres="${i}|${k}" aria-label="Supprimer">${icone('poubelle', 15)}</button></div>`).join('')}
-          <button class="btn btn-mini" data-ajout-pres="${i}">${icone('plus', 14)} Plage de présence</button></div>` : ''}
+        ${renduPresences(e, u)}
       </div>`).join('')}
       <button class="btn" data-ajout-eleve>${icone('plus', 15)} Élève</button>
     </section>
@@ -566,6 +563,7 @@ function rendreParametres() {
 
 function brancherParametres(racine) {
   brancherBibliotheque(racine);
+  brancherPresences(racine);
   const silencieux = (fn) => maj((s) => fn(s.ulis), { rendu: false });
   const fort = (fn) => maj((s) => fn(s.ulis));
   const val = (el) => (el.type === 'number' ? Number(el.value) : el.value);
@@ -605,9 +603,6 @@ function brancherParametres(racine) {
     if (d.classeI !== undefined) silencieux((u) => { u.classes[Number(d.classeI)][d.k] = el.value; });
     if (d.sport) { const [i, k] = d.sport.split('|').map(Number); silencieux((u) => modifierSportPeriode(u.classes[i], k, Number(d.epsP), { [d.k]: el.value })); }
     if (d.eleveI !== undefined) maj((s) => { ul(s)[Number(d.eleveI)][d.k] = el.value; }, { rendu: false });
-    if (d.tp !== undefined) maj((s) => { const e2 = ul(s)[Number(d.tp)]; e2.tempsPartiel = el.checked; if (el.checked && !e2.presences?.length) e2.presences = s.ulis.jours.map((j) => ({ id: uid(), jour: j, debut: s.ulis.journee.debut, fin: '12:00', periodes: [] })); });
-    if (d.pres) { const [i, k] = d.pres.split('|').map(Number); maj((s) => { ul(s)[i].presences[k][d.k] = el.value; }, { rendu: false }); }
-    if (d.presP) { const [i, k] = d.presP.split('|').map(Number); maj((s) => { const x = ul(s)[i].presences[k]; const set = new Set(x.periodes || []); el.checked ? set.add(Number(d.p)) : set.delete(Number(d.p)); x.periodes = [...set].sort(); }, { rendu: false }); }
   });
   racine.addEventListener('click', (e) => {
     const b = e.target.closest('button');
@@ -638,8 +633,6 @@ function brancherParametres(racine) {
     if (d.supprSport) fort((u) => { const [i, k] = ij(d.supprSport); supprimerSportPeriode(u.classes[i], k, Number(d.epsP)); });
     if ('ajoutEleve' in d) maj((s) => { s.eleves.push(nouvelEleve({ prenom: `Élève ${ul(s).length + 1}`, ulis: true, classeId: s.ulis.classes[0]?.id || '', niveau: s.ulis.classes[0]?.niveau || '' })); });
     if (d.supprEleve && confirm('Retirer cet élève du dispositif ? Il est retiré des créneaux mais reste dans l’onglet Élèves, avec son carnet.')) maj((s) => { const el = ul(s)[Number(d.supprEleve)]; el.ulis = false; s.ulis.creneaux.forEach((c) => { c.eleves = (c.eleves || []).filter((x) => x !== el.id); }); });
-    if (d.ajoutPres) maj((s) => { const e2 = ul(s)[Number(d.ajoutPres)]; e2.presences.push({ id: uid(), jour: s.ulis.jours[0], debut: s.ulis.journee.debut, fin: '12:00', periodes: [] }); });
-    if (d.supprPres) maj((s) => { const [i, k] = ij(d.supprPres); ul(s)[i].presences.splice(k, 1); });
     if ('exemple' in d) charger();
     if ('viderUlis' in d && confirm('Effacer classes, AESH et créneaux du dispositif ULIS ? Les élèves (sauf ceux de l’exemple) restent dans l’onglet Élèves.')) {
       maj((s) => { s.ulis = ulisInitial(); delete s.ulis.eleves; s.eleves = s.eleves.filter((x) => !x.exemple); s.eleves.forEach((x) => { x.classeId = ''; }); });
