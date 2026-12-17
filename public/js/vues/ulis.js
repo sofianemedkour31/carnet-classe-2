@@ -12,7 +12,9 @@ import {
   couloirs, intervenants, nomIntervenant, creneauxPeriode, exemple, ulisInitial, elevesDisponibles, classesDisponibles,
   STYLES_ULIS, styleCreneau, TRAME_ULIS, COULEURS_ULIS, paletteUlis, couleurValide,
 } from '../ulis.js';
-import { creerModele, modeleSVG, PICTOGRAMMES_ULIS, pictosSelectionnes, sourcePicto, imageSure, importerPicto } from '../ulis-modele.js';
+import { creerModele, modeleSVG, pictosChoisis, sourcePicto, imageSure, importerPicto } from '../ulis-modele.js';
+import { bibliothequePictos } from '../pictogrammes.js';
+import { renduBibliotheque, brancherBibliotheque } from './pictogrammes.js';
 import { exporterModeles } from '../ulis-export.js';
 
 const U = () => ulisEtat(); // élèves : liste commune de l'application (onglet Élèves)
@@ -276,12 +278,12 @@ function editerCreneau(existant, defauts = {}) {
         ${u.aesh.map((a) => `<label class="puce-eleve ${c.aesh.includes(a.id) ? 'actif' : ''}"><input type="checkbox" data-aesh="${a.id}" ${c.aesh.includes(a.id) ? 'checked' : ''}>${esc(a.nom)}</label>`).join('')}
       </div></div>
       <label class="champ"><span>Contenu / objet (facultatif)</span><input data-c="objet" value="${esc(c.objet)}" placeholder="Lecture — groupe de besoin, co-intervention maths…"></label>
-      <fieldset class="ulis-pictos"><legend>Pictogrammes pour le calendrier élève · plusieurs choix possibles</legend>
-        <div class="ulis-choix-pictos">${PICTOGRAMMES_ULIS.map((picto) => `<button type="button" data-picto="${picto.id}" class="${pictosSelectionnes(c).includes(picto.id) ? 'actif' : ''}" aria-pressed="${pictosSelectionnes(c).includes(picto.id)}" title="${esc(picto.nom)}"><img src="${picto.id === 'enseignant' && imageSure(u.coordo.image) ? esc(u.coordo.image) : picto.src}" alt=""><span>${esc(picto.nom)}</span></button>`).join('')}</div>
+      <fieldset class="ulis-pictos"><legend>Pictogrammes du créneau · plusieurs choix possibles</legend>
+        <div class="ulis-choix-pictos">${bibliothequePictos(u).map((picto) => `<button type="button" data-picto="${esc(picto.id)}" class="${pictosChoisis(c, u).includes(picto.id) ? 'actif' : ''}" aria-pressed="${pictosChoisis(c, u).includes(picto.id)}" title="${esc(picto.nom)}"><img src="${esc(picto.id === 'enseignant' && imageSure(u.coordo.image) ? u.coordo.image : picto.src)}" alt=""><span>${esc(picto.nom)}</span></button>`).join('')}</div>
         <div class="ligne-champs"><label class="champ"><span>Importer une image (PNG, JPEG, WebP · 5 Mo max.)</span><input type="file" accept="image/png,image/jpeg,image/webp" data-import-picto></label>
           ${c.image && imageSure(c.image) ? `<img class="ulis-picto-personnel" src="${esc(c.image)}" alt="Pictogramme importé">` : ''}
           <button type="button" class="btn" data-reset-pictos="aucun">Sans pictogramme</button><button type="button" class="btn" data-reset-pictos="auto">Pictogrammes par défaut</button></div>
-        <p class="note">Les photos des adultes présents sont ajoutées automatiquement depuis les paramètres. Clique sur plusieurs pictogrammes pour les associer. Les images restent sur cet ordinateur et dans les sauvegardes JSON.</p>
+        <p class="note">Les boutons cochés correspondent à tes choix explicites : ils apparaissent dans toutes les vues du modèle PowerPoint. Le calendrier élève dispose aussi de pictogrammes et de photos automatiques. La bibliothèque se gère dans les paramètres ULIS et se synchronise avec le carnet dans Drive.</p>
         <p class="note" data-import-etat role="status">${importEnCours ? 'Import en cours…' : ''}</p>
       </fieldset>
 
@@ -353,10 +355,10 @@ function editerCreneau(existant, defauts = {}) {
           redessiner();
         }
         if ('picto' in b.dataset) {
-          const ids = new Set(pictosSelectionnes(c)), id = b.dataset.picto;
+          const ids = new Set(pictosChoisis(c, u)), id = b.dataset.picto;
           ids.has(id) ? ids.delete(id) : ids.add(id);
           if (id === 'enseignant' && c.coordo) c.sansPhoto = !ids.has(id);
-          c.pictos = [...ids].filter((picto) => picto !== 'enseignant' || !c.coordo); c.picto = ''; redessiner();
+          c.pictos = [...ids]; c.picto = ''; redessiner();
         }
         if ('resetPictos' in b.dataset) {
           c.picto = b.dataset.resetPictos === 'aucun' ? 'aucun' : ''; c.image = '';
@@ -470,6 +472,7 @@ function rendreParametres() {
     <div class="nav-date"><a class="btn btn-primaire" href="#/edt/ulis">${icone('calendrier', 16)} Retour à l’emploi du temps</a></div>
   </div>
   <div class="param-ulis">
+    ${renduBibliotheque(u)}
     <section class="carte">
       <h2>Couleurs des emplois du temps</h2>
       <p class="note">Deux palettes indépendantes, communes à toutes les périodes. Choisis une couleur ou saisis son code hexadécimal. Les choix sont enregistrés automatiquement et repris dans l’aperçu, l’impression et les exports PDF/PPTX de la vue correspondante.</p>
@@ -538,6 +541,7 @@ function rendreParametres() {
 }
 
 function brancherParametres(racine) {
+  brancherBibliotheque(racine);
   const silencieux = (fn) => maj((s) => fn(s.ulis), { rendu: false });
   const fort = (fn) => maj((s) => fn(s.ulis));
   const val = (el) => (el.type === 'number' ? Number(el.value) : el.value);

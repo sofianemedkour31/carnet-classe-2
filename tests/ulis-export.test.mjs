@@ -78,8 +78,8 @@ test('palettes coordonnateur et élèves indépendantes, persistées et appliqu�
   assert.equal(calendrierEleve(u, u.eleves[0], [cr({ type: 'SOIN' })]).find((c) => c.cr).fond, '#AABBCC');
   const scene = creerModele(u, { mode: 'coordo' }, [co]);
   assert.ok(scene.elements.some((e) => e.type === 'rect' && e.fond === '#221144'));
-  assert.ok(scene.elements.some((e) => e.type === 'texte' && e.texte.includes('Co-intervention') && e.couleur === '#FFFFFF'));
-  assert.match(modeleSVG(scene), /fill="#FFFFFF">Co-intervention/);
+  assert.ok(scene.elements.some((e) => e.type === 'texte' && e.texte === 'CR + coordo' && e.couleur === '#FFFFFF'));
+  assert.match(modeleSVG(scene), /fill="#FFFFFF">CR \+ coordo/);
   const copie = JSON.parse(JSON.stringify(u));
   assert.deepEqual(paletteUlis(copie, 'eleve'), paletteUlis(u, 'eleve'));
   delete copie.couleurs.coordo;
@@ -144,7 +144,7 @@ test('soins extérieurs : pictogramme santé, fond blanc, jamais classe verte m�
 test('exports adultes lisibles : modalité/classe/enseignant pour le coordo, classe/enseignant pour l’AESH, aucun élève', () => {
   const u = configuration(); u.classes[0].enseignant = 'Mme Martin';
   const c = cr({ coordo: true, objet: 'Séance détaillée à exclure' });
-  assert.equal(libelleCreneau(u, 'coordo', c), 'Co-intervention avec le coordo\nCE1\nMme Martin');
+  assert.equal(libelleCreneau(u, 'coordo', c), 'CR + coordo\nCE1\nMme Martin');
   assert.equal(libelleCreneau(u, 'aesh', c), 'CE1\nMme Martin');
   for (const mode of ['ensemble', 'coordo', 'aesh', 'classe']) {
     const scene = creerModele(u, { mode, id: 'cl' }, [c]);
@@ -164,6 +164,45 @@ test('anciens horaires et pauses personnalisées sont conservés ; créneau hors
   const scene = creerModele(u, {}, [cr({ debut: '08:00', fin: '17:00', objet: 'UnTitreTrèsLongSansEspaces'.repeat(10) })]);
   assert.ok(scene.zones.filter((z) => z.cr).every((z) => z.h > 0 && z.y >= 70 && z.y + z.h < 683));
   assert.ok(scene.elements.filter((e) => e.type === 'texte').every((e) => e.taille > 0 && Number.isFinite(e.taille)));
+});
+
+test('coordonnateur : sigles des modalités dans les cases et la légende', () => {
+  const u = configuration();
+  for (const [type, coordo, sigle] of [['RU', true, 'RU'], ['CR', false, 'CR'], ['CR', true, 'CR + coordo'], ['AESH', false, 'AESH'], ['SOIN', false, 'SANTÉ']]) {
+    const c = cr({ type, coordo });
+    assert.equal(libelleCreneau(u, 'coordo', c).split('\n')[0], sigle);
+    const scene = creerModele(u, { mode: 'coordo' }, [c]);
+    assert.ok(scene.elements.some((e) => e.type === 'texte' && e.texte === sigle));
+    assert.ok(!scene.elements.some((e) => e.type === 'texte' && /Regroupement ULIS|Classe de référence|Co-intervention avec/.test(e.texte)));
+  }
+});
+
+test('pause méridienne personnalisée : une seule ligne, avec horaires pour coordo, AESH et élève', () => {
+  const u = configuration();
+  // 13h20 appartient à l'ancienne trame et découpait le repas 11h30–13h30 en deux lignes.
+  u.pauses = u.pauses.map((p) => p.libelle === 'Pause méridienne' ? { ...p, fin: '13:30' } : p);
+  const repas = lignesModele(u, []).filter((r) => r.libelle === 'Pause méridienne');
+  assert.equal(repas.length, 1);
+  assert.equal(repas[0].debut, 11 * 60 + 30);
+  assert.equal(repas[0].fin, 13 * 60 + 30);
+  assert.equal(lignesModele(u, []).filter((r) => r.libelle === 'Récréation').length, 2);
+  for (const mode of ['coordo', 'aesh', 'eleve']) {
+    const scene = creerModele(u, { mode, id: 'e' }, []);
+    const textes = scene.elements.filter((e) => e.type === 'texte');
+    assert.equal(textes.filter((e) => e.texte === '11h30 – 13h30').length, 1);
+    if (mode !== 'eleve') assert.equal(textes.filter((e) => e.texte === 'Pause méridienne').length, 1);
+    assert.ok(!textes.some((e) => /11h30 – 13h20|13h20 – 13h30/.test(e.texte)));
+  }
+});
+
+test('pause personnalisée traversant plusieurs lignes : les créneaux gardent leurs positions', () => {
+  const u = configuration();
+  u.pauses = [{ debut: '12:00', fin: '13:40', libelle: 'Pause méridienne' }, { debut: '12:00', fin: '13:40', libelle: 'Pause méridienne' }];
+  const lignes = lignesModele(u, []);
+  assert.equal(lignes.filter((r) => r.libelle === 'Pause méridienne').length, 1);
+  const scene = creerModele(u, { mode: 'coordo' }, [cr({ debut: '13:40', fin: '15:00' })]);
+  assert.ok(scene.zones.some((z) => z.cr === 'cr' && z.h > 0));
+  assert.ok(scene.elements.every((e) => Number.isFinite(e.x) && Number.isFinite(e.y)));
 });
 
 // Lecteur ZIP indépendant limité aux fichiers stockés : contrôle les entrées et

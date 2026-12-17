@@ -1,13 +1,8 @@
 // Une composition commune à l'aperçu et aux deux exports. Dimensions et hauteurs
 // relevées dans le PowerPoint « Emploi du temps ULIS 2026-2027 — Période 2 ».
 import { JOURS_ULIS, STYLES_ULIS, TRAME_ULIS, min, hhmm, couloirs, styleCreneau, indisposEleve, paletteUlis } from './ulis.js';
-
-export const PICTOGRAMMES_ULIS = [
-  ['regroupement', 'Regroupement ULIS'], ['classe', 'Classe de référence'],
-  ['orthophonie', 'Orthophonie'], ['sport', 'Sport'], ['accompagnement', 'Accompagnement'],
-  ['velo', 'Vélo'], ['motricite', 'Motricité'], ['piscine', 'Piscine'],
-  ['sante', 'Prise en charge extérieure · santé'], ['enseignant', 'Photo du coordonnateur'],
-].map(([id, nom]) => ({ id, nom, src: `/images/ulis/${id}.png` }));
+import { sourcePicto, imageSure } from './pictogrammes.js';
+export { PICTOGRAMMES_ULIS, sourcePicto, imageSure } from './pictogrammes.js';
 
 export const pictoParDefaut = (c) => {
   const activite = `${c.activite || ''} ${c.objet || ''}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -16,13 +11,24 @@ export const pictoParDefaut = (c) => {
   if (/\beps\b|\bsport\b/.test(activite)) return 'sport';
   return c.type === 'RU' ? 'regroupement' : c.type === 'AESH' ? 'accompagnement' : 'classe';
 };
-export const sourcePicto = (id) => PICTOGRAMMES_ULIS.find((p) => p.id === id)?.src || '';
-export const imageSure = (src) => /^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(src || '') || PICTOGRAMMES_ULIS.some((p) => p.src === src);
-
-export function pictosSelectionnes(c) {
+export function pictosSelectionnes(c, u) {
   if (c.picto === 'aucun') return [];
   const ids = Array.isArray(c.pictos) ? c.pictos : c.image ? [] : [c.picto || pictoParDefaut(c)];
-  return [...new Set([...ids, ...(c.coordo && !c.sansPhoto ? ['enseignant'] : [])])].filter(sourcePicto);
+  return [...new Set([...ids, ...(c.coordo && !c.sansPhoto ? ['enseignant'] : [])])].filter((id) => sourcePicto(id, u));
+}
+
+const imagePicto = (id, u) => id === 'enseignant' && imageSure(u.coordo.image) ? u.coordo.image : sourcePicto(id, u);
+
+export function pictosChoisis(c, u) {
+  if (c.picto === 'aucun') return [];
+  const ids = Array.isArray(c.pictos) ? c.pictos : c.picto ? [c.picto] : [];
+  return [...new Set(ids)].filter((id) => sourcePicto(id, u));
+}
+
+// Les vues adultes affichent les pictogrammes choisis explicitement, sans ajouter les photos automatiques des élèves.
+export function pictogrammesChoisis(c, u) {
+  if (c.picto === 'aucun') return [];
+  return [...new Set([...pictosChoisis(c, u).map((id) => imagePicto(id, u)), ...(imageSure(c.image) ? [c.image] : [])])];
 }
 
 export function pictogrammesCreneau(c, u) {
@@ -30,8 +36,8 @@ export function pictogrammesCreneau(c, u) {
   const classes = c.type === 'CR' || c.type === 'AESH' ? u.classes.filter((cl) => c.classeId ? c.classeId === cl.id
     : u.eleves.some((e) => (c.eleves || []).includes(e.id) && e.classeId === cl.id)) : [];
   const photosAesh = u.aesh.filter((a) => (c.aesh || []).includes(a.id)).map((a) => a.image).filter(imageSure);
-  const ids = pictosSelectionnes(c).filter((id) => !(id === 'accompagnement' && photosAesh.length));
-  return [...new Set([...ids.map((id) => id === 'enseignant' && imageSure(u.coordo.image) ? u.coordo.image : sourcePicto(id)),
+  const ids = pictosSelectionnes(c, u).filter((id) => !(id === 'accompagnement' && photosAesh.length));
+  return [...new Set([...ids.map((id) => imagePicto(id, u)),
     ...classes.map((cl) => cl.imageEnseignant).filter(imageSure), ...photosAesh,
     ...(imageSure(c.image) ? [c.image] : [])])];
 }
@@ -42,7 +48,8 @@ export function libelleCreneau(u, mode, c) {
     : c.type === 'RU' ? [] : u.classes.filter((cl) => u.eleves.some((e) => (c.eleves || []).includes(e.id) && e.classeId === cl.id));
   const cibles = classes.flatMap((cl) => [cl.nom, cl.enseignant]).filter(Boolean);
   if (!cibles.length && c.type === 'RU') cibles.push('Dispositif ULIS', u.coordo.nom);
-  return [...(mode === 'aesh' ? [] : [styleCreneau(c).libelle]), ...cibles].filter(Boolean).join('\n');
+  const style = styleCreneau(c);
+  return [...(mode === 'aesh' ? [] : [mode === 'coordo' ? style.court : style.libelle]), ...cibles].filter(Boolean).join('\n');
 }
 
 /** Complète la journée d'un élève sans modifier le planning enregistré.
@@ -81,8 +88,8 @@ export function calendrierEleve(u, eleve, creneaux) {
         const c = principal.type === 'RU' && aesh ? { ...principal, aesh: ['presence'] } : principal;
         fond = principal.type === 'CR' && !principal.coordo && aesh ? palette.AESH : styleCreneau(c, u, 'eleve').couleur;
         sources = actifs.flatMap((c) => pictogrammesCreneau({ ...c, classeId: c.classeId || eleve.classeId }, u));
-        if (principal.type === 'AESH' && classe) sources.unshift(sourcePicto('classe'));
-        if (sport) sources.push(sourcePicto(/piscine|natation/i.test(sport.texte) ? 'piscine' : 'sport'));
+        if (principal.type === 'AESH' && classe) sources.unshift(sourcePicto('classe', u));
+        if (sport) sources.push(sourcePicto(/piscine|natation/i.test(sport.texte) ? 'piscine' : 'sport', u));
         etat = 'intervention';
       } else if (!commun && classe && a >= min(u.journee.debut) && b <= min(u.journee.fin)) {
         fond = palette.CR;
@@ -124,7 +131,7 @@ export function lignesModele(u, creneaux, profil = PROFILS.eleve) {
   const communs = [...(u.pauses || []), ...accueils];
   const bornes = [...new Set([d0, d1, ...trame.flatMap((r) => [min(r.debut), min(r.fin)]),
     ...communs.flatMap((r) => [min(r.debut), min(r.fin)])])].filter((m) => m >= d0 && m <= d1).sort((a, b) => a - b);
-  return bornes.slice(0, -1).map((debut, i) => {
+  const lignes = bornes.slice(0, -1).map((debut, i) => {
     const fin = bornes[i + 1];
     const ref = trame.find((r) => min(r.debut) <= debut && min(r.fin) >= fin);
     const indexRef = ref ? TRAME_ULIS.findIndex((r) => r.debut === ref.debut && r.fin === ref.fin) : -1;
@@ -132,6 +139,16 @@ export function lignesModele(u, creneaux, profil = PROFILS.eleve) {
     return { debut, fin, libelle: commun?.libelle || '', commun: !!commun,
       poids: ref ? (indexRef >= 0 ? profil.lignes[indexRef] : ref.hauteur || 600000) * (fin - debut) / (min(ref.fin) - min(ref.debut)) : (fin - debut) * 10000 };
   });
+  // Une pause personnalisée peut traverser plusieurs repères de l'ancienne trame.
+  // Fusionner ces morceaux conserve ses horaires et la hauteur totale du modèle.
+  return lignes.reduce((sortie, r) => {
+    const precedente = sortie.at(-1);
+    if (r.commun && precedente?.commun && precedente.fin === r.debut && precedente.libelle === r.libelle) {
+      precedente.fin = r.fin;
+      precedente.poids += r.poids;
+    } else sortie.push({ ...r });
+    return sortie;
+  }, []);
 }
 
 function mesurer(texte, taille, font) {
@@ -208,7 +225,7 @@ export function creerModele(u, { mode = 'ensemble', id = '' } = {}, creneaux, { 
     const rh = (h - entete) * r.poids / total;
     plageY.push({ ...r, y: cy, h: rh });
     rect(x, cy, heure, rh);
-    texte(mode !== 'eleve' && r.libelle === 'Pause méridienne' ? '' : `${formatHeure(hhmm(r.debut))} – ${formatHeure(hhmm(r.fin))}`, x, cy, heure, rh, 16, FONT, { repere: true });
+    texte(`${formatHeure(hhmm(r.debut))} – ${formatHeure(hhmm(r.fin))}`, x, cy, heure, rh, 16, FONT, { repere: true });
     rect(x + heure, cy, w - heure, rh);
     const occupes = creneaux.some((c) => min(c.debut) < r.fin && min(c.fin) > r.debut);
     if (r.commun && !occupes) texte(r.libelle, x + heure, cy, w - heure, rh, 16);
@@ -248,7 +265,16 @@ export function creerModele(u, { mode = 'ensemble', id = '' } = {}, creneaux, { 
       const style = styleCreneau(c, u, mode);
       rect(bx, by, bw, bh, style.couleur);
       const libelle = libelleCreneau(u, mode, c);
-      texte(libelle, bx + 2, by + 1, bw - 4, bh - 2, 16, FONT, { couleur: couleurTexte(style.couleur) });
+      const sources = pictogrammesChoisis(c, u);
+      if (sources.length && bw >= 160) {
+        const largeurImages = Math.min(160, bw * .42);
+        texte(libelle, bx + 2, by + 1, bw - largeurImages - 4, bh - 2, 16, FONT, { couleur: couleurTexte(style.couleur) });
+        imagesDansCase(sources, bx + bw - largeurImages, by, largeurImages, bh);
+      } else {
+        const hauteurImages = sources.length ? Math.min(70, bh * .45) : 0;
+        texte(libelle, bx + 2, by + 1, bw - 4, bh - hauteurImages - 2, 16, FONT, { couleur: couleurTexte(style.couleur) });
+        imagesDansCase(sources, bx, by + bh - hauteurImages, bw, hauteurImages);
+      }
       scene.zones.push({ x: bx, y: by, w: bw, h: bh, cr: c.id, libelle });
     });
   });
@@ -259,7 +285,7 @@ export function creerModele(u, { mode = 'ensemble', id = '' } = {}, creneaux, { 
   legendes.forEach((t, i) => {
     const lw = [210, 295, 200, 220, 290][i];
     rect(lx, 696, 14, 10, t.couleur, '#555555');
-    texte(t.libelle, lx + 18, 691, lw - 22, 20, 12);
+    texte(mode === 'coordo' ? t.court : t.libelle, lx + 18, 691, lw - 22, 20, 12);
     lx += lw;
   });
   scene.annee = annee;

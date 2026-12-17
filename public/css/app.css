@@ -937,3 +937,11 @@ body.impression-paysage .zone-impression { page: paysage; }
   .reglages input, .reglages select { min-width: 0; max-width: 100%; }
 }
 @media print { .cloud-statut { display: none; } }
+
+/* Bibliothèque de pictogrammes ULIS */
+.ulis-bibliotheque { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; margin: 18px 0; }
+.ulis-biblio-picto { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--trait); border-radius: 10px; min-width: 0; }
+.ulis-biblio-picto > img { width: 76px; height: 76px; object-fit: contain; }
+.ulis-biblio-picto > strong { text-align: center; font-size: 13px; overflow-wrap: anywhere; }
+.ulis-biblio-picto .boutons { justify-content: center; margin-top: auto; }
+.ulis-pictos-retires { border-top: 1px solid var(--trait); margin-top: 12px; padding-top: 12px; }
