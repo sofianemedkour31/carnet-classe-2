@@ -6,11 +6,13 @@ Tableau de bord enseignant (tableau de bord, emploi du temps, cahier journal) do
 > → **Résoudre des problèmes additifs en une étape de types parties-tout et comparaison.** `MA-CE2-RP-01`
 > *Recherche d'une partie, tout connu : structure parties-tout.*
 
-Aucune dépendance, aucun build : des modules JavaScript natifs côté navigateur, trois fonctions Node côté serveur.
+Aucune dépendance, aucun build : des modules JavaScript natifs côté navigateur et des fonctions Node côté serveur.
 
 ## Sauvegarde cloud et compte Google
 
 **Réglages → Mon carnet dans Google Drive** permet de connecter le même compte Google sur tous ses appareils. Le carnet complet, images comprises, est sauvegardé dans un dossier privé **Carnet de classe**. Le navigateur conserve un cache pour les coupures réseau. Les versions concurrentes sont conservées et demandent un choix explicite.
+
+**[Ouvrir l'application en ligne](https://carnet-classe-2.vercel.app)**. La connexion Google est configurée pour le compte propriétaire, dans l'audience de test du projet Google Cloud existant. La première connexion et le consentement Google sont à effectuer dans le navigateur de l'utilisateur.
 
 La connexion nécessite d'activer Google Drive API et de créer un client OAuth Google Cloud. Voir le **[guide de configuration et de migration Google Drive](docs/google-drive.md)** et les variables de **[.env.example](.env.example)**. Les identifiants Google sont configurés sur le serveur, jamais dans le code public.
 
