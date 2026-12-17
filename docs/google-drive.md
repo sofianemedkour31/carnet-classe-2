@@ -2,6 +2,8 @@
 
 Le code est prêt pour une application Web hébergée sur Vercel. La connexion réelle nécessite un client OAuth Google Cloud propre à cette application. Une connexion Google Drive dans ChatGPT ne fournit pas les identifiants de connexion de l'application.
 
+**Adresse de l'application : https://carnet-classe-2.vercel.app**. Le projet Vercel est relié à la branche `main` du dépôt ; les prochains envois Git y déclenchent un déploiement. `APP_URL` et `SESSION_SECRET` sont déjà définis pour la production. Ajouter `GOOGLE_CLIENT_ID` et `GOOGLE_CLIENT_SECRET` dans [les variables du projet Vercel](https://vercel.com/sofianemedkour31-6816s-projects/carnet-classe-2/settings/environment-variables), puis redéployer.
+
 ## 1. Créer le projet Google Cloud
 
 1. Ouvrir la [console Google Cloud](https://console.cloud.google.com/) et créer un projet, par exemple **Carnet de classe**.
@@ -18,7 +20,7 @@ Ajouter ces **URI de redirection autorisés**, en remplaçant le domaine de prod
 
 ```text
 http://localhost:5173/api/google?action=callback
-https://VOTRE-DOMAINE.vercel.app/api/google?action=callback
+https://carnet-classe-2.vercel.app/api/google?action=callback
 ```
 
 Le domaine, le protocole, le port et les paramètres doivent correspondre exactement. Le flux utilisé passe par le serveur ; aucune bibliothèque Google tierce n'est chargée dans le navigateur.
