@@ -47,9 +47,19 @@ export function libelleCreneau(u, mode, c) {
   const classes = c.classeId ? u.classes.filter((cl) => cl.id === c.classeId)
     : c.type === 'RU' ? [] : u.classes.filter((cl) => u.eleves.some((e) => (c.eleves || []).includes(e.id) && e.classeId === cl.id));
   const cibles = classes.flatMap((cl) => [cl.nom, cl.enseignant]).filter(Boolean);
-  if (!cibles.length && c.type === 'RU') cibles.push('Dispositif ULIS', u.coordo.nom);
+  if (!cibles.length && c.type === 'RU') {
+    cibles.push('Dispositif ULIS');
+    if (mode !== 'ensemble' && c.coordo) cibles.push(u.coordo.nom);
+  }
+  if (mode === 'ensemble') {
+    if (c.coordo) cibles.push(`Coordo : ${u.coordo.nom || 'Coordonnateur·rice'}`);
+    for (const id of new Set(c.aesh || [])) {
+      const aesh = u.aesh.find((a) => a.id === id);
+      cibles.push(aesh?.nom ? `AESH : ${aesh.nom}` : 'AESH');
+    }
+  }
   const style = styleCreneau(c);
-  return [...(mode === 'aesh' ? [] : [mode === 'coordo' ? style.court : style.libelle]), ...cibles].filter(Boolean).join('\n');
+  return [...(mode === 'aesh' ? [] : [['coordo', 'ensemble'].includes(mode) ? style.court : style.libelle]), ...cibles].filter(Boolean).join('\n');
 }
 
 /** Complète la journée d'un élève sans modifier le planning enregistré.
@@ -285,7 +295,7 @@ export function creerModele(u, { mode = 'ensemble', id = '' } = {}, creneaux, { 
   legendes.forEach((t, i) => {
     const lw = [210, 295, 200, 220, 290][i];
     rect(lx, 696, 14, 10, t.couleur, '#555555');
-    texte(mode === 'coordo' ? t.court : t.libelle, lx + 18, 691, lw - 22, 20, 12);
+    texte(['coordo', 'ensemble'].includes(mode) ? t.court : t.libelle, lx + 18, 691, lw - 22, 20, 12);
     lx += lw;
   });
   scene.annee = annee;

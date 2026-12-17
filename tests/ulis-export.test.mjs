@@ -166,15 +166,55 @@ test('anciens horaires et pauses personnalisées sont conservés ; créneau hors
   assert.ok(scene.elements.filter((e) => e.type === 'texte').every((e) => e.taille > 0 && Number.isFinite(e.taille)));
 });
 
-test('coordonnateur : sigles des modalités dans les cases et la légende', () => {
+test('coordonnateur et ensemble : sigles des modalités dans les cases et la légende', () => {
   const u = configuration();
   for (const [type, coordo, sigle] of [['RU', true, 'RU'], ['CR', false, 'CR'], ['CR', true, 'CR + coordo'], ['AESH', false, 'AESH'], ['SOIN', false, 'SANTÉ']]) {
     const c = cr({ type, coordo });
-    assert.equal(libelleCreneau(u, 'coordo', c).split('\n')[0], sigle);
-    const scene = creerModele(u, { mode: 'coordo' }, [c]);
-    assert.ok(scene.elements.some((e) => e.type === 'texte' && e.texte === sigle));
-    assert.ok(!scene.elements.some((e) => e.type === 'texte' && /Regroupement ULIS|Classe de référence|Co-intervention avec/.test(e.texte)));
+    for (const mode of ['coordo', 'ensemble']) {
+      assert.equal(libelleCreneau(u, mode, c).split('\n')[0], sigle);
+      const scene = creerModele(u, { mode }, [c]);
+      assert.ok(scene.elements.some((e) => e.type === 'texte' && e.texte === sigle));
+      assert.ok(!scene.elements.some((e) => e.type === 'texte' && /Regroupement ULIS|Classe de référence|Co-intervention avec|Présence de l’AESH|Prise en charge extérieure/.test(e.texte)));
+    }
   }
+});
+
+test('ensemble : RU avec coordonnateur et AESH affiche les intervenants affectés, sans doublon', () => {
+  const u = configuration();
+  u.coordo.nom = 'Mme Dupont';
+  u.aesh = [{ id: 'a1', nom: 'Mme Durand' }, { id: 'a2', nom: 'M. Martin' }, { id: 'a3', nom: 'Non affectée' }];
+  const c = cr({ type: 'RU', classeId: null, coordo: true, aesh: ['a1', 'a1', 'a2'] });
+  const libelle = libelleCreneau(u, 'ensemble', c);
+  assert.equal(libelle, 'RU\nDispositif ULIS\nCoordo : Mme Dupont\nAESH : Mme Durand\nAESH : M. Martin');
+  const scene = creerModele(u, { mode: 'ensemble' }, [c]);
+  const texteCase = scene.elements.filter((e) => e.type === 'texte' && e.y < 680).map((e) => e.texte).join(' ');
+  assert.ok(texteCase.includes('Mme Dupont'));
+  assert.ok(texteCase.includes('Mme Durand'));
+  assert.ok(texteCase.includes('M. Martin'));
+  assert.ok(!texteCase.includes('Non affectée'));
+  assert.ok(!texteCase.includes('Élève <test>'));
+  assert.match(modeleSVG(scene), /Mme Durand/);
+});
+
+test('ensemble : RU sans AESH ou sans coordonnateur ne crée pas une présence fictive', () => {
+  const u = configuration();
+  u.coordo.nom = 'Mme Dupont';
+  u.aesh = [{ id: 'a1', nom: 'Mme Durand' }];
+  const coordoSeul = libelleCreneau(u, 'ensemble', cr({ type: 'RU', classeId: null, coordo: true, aesh: [] }));
+  assert.ok(coordoSeul.includes('Coordo : Mme Dupont'));
+  assert.ok(!coordoSeul.includes('AESH'));
+  const aeshSeule = libelleCreneau(u, 'ensemble', cr({ type: 'RU', classeId: null, coordo: false, aesh: ['a1'] }));
+  assert.ok(aeshSeule.includes('AESH : Mme Durand'));
+  assert.ok(!aeshSeule.includes('Mme Dupont'));
+  assert.ok(!aeshSeule.includes('Coordo'));
+});
+
+test('ensemble : un accompagnement AESH distinct indique aussi son intervenant', () => {
+  const u = configuration();
+  u.aesh = [{ id: 'a1', nom: 'Mme Durand' }];
+  const c = cr({ type: 'AESH', coordo: false, aesh: ['a1'] });
+  assert.equal(libelleCreneau(u, 'ensemble', c), 'AESH\nCE1\nAESH : Mme Durand');
+  assert.equal(libelleCreneau(u, 'aesh', c), 'CE1', 'la vue dédiée AESH conserve son contenu');
 });
 
 test('pause méridienne personnalisée : une seule ligne, avec horaires pour coordo, AESH et élève', () => {

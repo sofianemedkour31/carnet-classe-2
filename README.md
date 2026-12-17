@@ -209,7 +209,7 @@ Dans **Paramètres ULIS**, les réglages **Photo du coordonnateur**, **Photo de 
 
 Les prénoms des élèves sont stockés dans le navigateur et, si Google est connecté, dans le Drive privé du compte : rien de ce module n'est envoyé à Albert. Les élèves de l'EDT ULIS sont ceux de l'onglet Élèves (cochés « dispositif ULIS »).
 
-Dans la vue **Modèle PowerPoint → Coordonnateur**, les modalités utilisent les sigles **RU**, **CR**, **CR + coordo**, **AESH** et **SANTÉ**, dans les cases et la légende. Une pause personnalisée qui traverse les repères de l'ancienne trame est affichée sur une seule ligne continue, avec ses horaires, également dans les vues AESH et élève.
+Dans les vues **Modèle PowerPoint → Coordonnateur** et **Ensemble**, les modalités utilisent les sigles **RU**, **CR**, **CR + coordo**, **AESH** et **SANTÉ**, dans les cases et la légende. La vue Ensemble indique aussi les intervenants réellement affectés : **Coordo : nom** et **AESH : nom**, y compris lorsque plusieurs AESH partagent un RU avec le coordonnateur. Une pause personnalisée qui traverse les repères de l'ancienne trame est affichée sur une seule ligne continue, avec ses horaires, également dans les vues AESH et élève.
 
 **Paramètres ULIS → Bibliothèque de pictogrammes** permet d'ajouter une image PNG/JPEG/WebP, de renommer un pictogramme, de remplacer son image ou de le supprimer. La bibliothèque est commune aux périodes et incluse dans la sauvegarde Drive. Modifier une image met à jour les créneaux qui utilisent son identifiant ; supprimer un pictogramme retire ses affectations dans toutes les périodes. Les pictogrammes du modèle retirés peuvent être rétablis individuellement. Les photos automatiques des adultes restent réglées dans la section Intervenants.
 
