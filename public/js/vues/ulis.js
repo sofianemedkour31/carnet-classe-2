@@ -15,6 +15,7 @@ import {
 import { creerModele, modeleSVG, pictosChoisis, sourcePicto, imageSure, importerPicto } from '../ulis-modele.js';
 import { bibliothequePictos } from '../pictogrammes.js';
 import { renduBibliotheque, brancherBibliotheque } from './pictogrammes.js';
+import { PERIODES_EPS, sportsDePeriode, modifierSportPeriode, ajouterSportPeriode, supprimerSportPeriode } from '../eps.js';
 import { exporterModeles } from '../ulis-export.js';
 
 const U = () => ulisEtat(); // élèves : liste commune de l'application (onglet Élèves)
@@ -437,6 +438,33 @@ function imprimer() {
 const choixPeriodes = (liste = [], att) => `<span class="mini-periodes" title="Périodes concernées (aucune cochée = toute l’année)">${[1, 2, 3, 4, 5].map((i) => `<label><input type="checkbox" ${att} data-p="${i}" ${liste.includes(i) ? 'checked' : ''}>P${i}</label>`).join('')}</span>`;
 const selJour = (val, att) => `<select ${att}>${JOURS_ULIS.map((j) => `<option ${j === val ? 'selected' : ''}>${j}</option>`).join('')}</select>`;
 
+function periodeEps(classe, u) {
+  return PERIODES_EPS.includes(classe.periodeEpsAffichee) ? classe.periodeEpsAffichee : u.periode;
+}
+
+function rendreEps(classe, i, u) {
+  const p = periodeEps(classe, u);
+  const liste = sportsDePeriode(classe, p);
+  const nom = esc(classe.nom || 'Classe');
+  return `<div class="sports eps-par-periode">
+    <div class="eps-entete"><h3>EPS · ${nom}</h3>
+      <div class="segments eps-periodes" role="group" aria-label="Période EPS · ${nom}">
+        ${PERIODES_EPS.map((n) => `<button type="button" data-eps-periode="${i}" data-p="${n}" class="${n === p ? 'actif' : ''}" aria-pressed="${n === p}" aria-label="EPS ${nom} · P${n}">P${n}<span class="eps-compte">${sportsDePeriode(classe, n).length}</span></button>`).join('')}
+      </div>
+    </div>
+    <p class="note">Créneaux de P${p} uniquement. Les horaires des autres périodes sont conservés.</p>
+    ${liste.length ? liste.map(({ sport: s, index: k }) => `<div class="ligne-param sport">
+      <span class="badge-sport">P${p}</span>
+      ${selJour(s.jour, `data-sport="${i}|${k}" data-eps-p="${p}" data-k="jour" aria-label="Jour EPS ${nom} P${p}"`)}
+      <input type="time" data-sport="${i}|${k}" data-eps-p="${p}" data-k="debut" value="${esc(s.debut)}" aria-label="Début EPS ${nom} P${p}"><span>→</span>
+      <input type="time" data-sport="${i}|${k}" data-eps-p="${p}" data-k="fin" value="${esc(s.fin)}" aria-label="Fin EPS ${nom} P${p}">
+      <input class="lp-court" data-sport="${i}|${k}" data-eps-p="${p}" data-k="libelle" value="${esc(s.libelle || 'EPS')}" aria-label="Activité EPS ${nom} P${p}">
+      <button class="btn-icone btn-danger-ico" data-suppr-sport="${i}|${k}" data-eps-p="${p}" aria-label="Supprimer ce créneau EPS de ${nom} en P${p}">${icone('poubelle', 15)}</button>
+    </div>`).join('') : `<p class="eps-vide">Aucun créneau d’EPS en P${p} pour cette classe.</p>`}
+    <button class="btn btn-mini" data-ajout-sport="${i}" data-eps-p="${p}">${icone('plus', 14)} Ajouter un créneau EPS en P${p}</button>
+  </div>`;
+}
+
 function reglagePhoto(role, id, src, libelle) {
   const defaut = sourcePicto(role === 'coordo' ? 'enseignant' : role === 'aesh' ? 'accompagnement' : 'classe');
   return `<div class="ulis-photo-reglage">
@@ -505,15 +533,11 @@ function rendreParametres() {
 
     <section class="carte">
       <h2>Classes de référence et créneaux de sport</h2>
-      <p class="note">Pendant l’EPS (ou la piscine) de sa classe, un élève ne peut pas être pris en charge en regroupement : ces plages apparaissent en rouge dans l’emploi du temps. Coche les périodes si le créneau ne vaut pas toute l’année (cycle piscine…).</p>
+      <p class="note">Choisis P1 à P5 pour chaque classe, puis règle ses créneaux d’EPS ou de piscine. Ajouter, modifier ou supprimer un créneau ne concerne que la période affichée. Les anciens créneaux sont repris dans les périodes auxquelles ils étaient affectés. Pendant ces plages, un élève ne peut pas être pris en charge en regroupement ULIS.</p>
       ${u.classes.map((cl, i) => `<div class="bloc-classe">
         <div class="ligne-param"><input class="lp-nom" data-classe-i="${i}" data-k="nom" value="${esc(cl.nom)}" placeholder="CE1 B"><input data-classe-i="${i}" data-k="enseignant" value="${esc(cl.enseignant || '')}" placeholder="Enseignant·e"><select data-classe-i="${i}" data-k="niveau">${['', 'CP', 'CE1', 'CE2', 'CM1', 'CM2'].map((n) => `<option ${n === cl.niveau ? 'selected' : ''}>${n}</option>`).join('')}</select><input data-classe-i="${i}" data-k="site" value="${esc(cl.site || '')}" placeholder="Site"><button class="btn-icone btn-danger-ico" data-suppr-classe="${i}" aria-label="Supprimer la classe">${icone('poubelle', 15)}</button></div>
         ${reglagePhoto('classe', cl.id, cl.imageEnseignant, `Photo de l’enseignant · ${cl.nom}`)}
-        <div class="sports">${(cl.sport || []).map((s, k) => `<div class="ligne-param sport">
-          <span class="badge-sport">EPS</span>${selJour(s.jour, `data-sport="${i}|${k}" data-k="jour"`)}<input type="time" data-sport="${i}|${k}" data-k="debut" value="${s.debut}"><span>→</span><input type="time" data-sport="${i}|${k}" data-k="fin" value="${s.fin}">
-          <input class="lp-court" data-sport="${i}|${k}" data-k="libelle" value="${esc(s.libelle || 'EPS')}">${choixPeriodes(s.periodes, `data-sport-p="${i}|${k}"`)}
-          <button class="btn-icone btn-danger-ico" data-suppr-sport="${i}|${k}" aria-label="Supprimer">${icone('poubelle', 15)}</button></div>`).join('')}
-          <button class="btn btn-mini" data-ajout-sport="${i}">${icone('plus', 14)} Créneau de sport</button></div>
+        ${rendreEps(cl, i, u)}
       </div>`).join('')}
       <button class="btn" data-ajout-classe>${icone('plus', 15)} Classe de référence</button>
     </section>
@@ -579,8 +603,7 @@ function brancherParametres(racine) {
     if (d.pause !== undefined) silencieux((u) => { u.pauses[Number(d.pause)][d.k] = el.value; });
     if (d.aeshI !== undefined) silencieux((u) => { u.aesh[Number(d.aeshI)][d.k] = d.k === 'quotite' ? Math.round(Number(el.value) * 60) : el.value; });
     if (d.classeI !== undefined) silencieux((u) => { u.classes[Number(d.classeI)][d.k] = el.value; });
-    if (d.sport) { const [i, k] = d.sport.split('|').map(Number); silencieux((u) => { u.classes[i].sport[k][d.k] = el.value; }); }
-    if (d.sportP) { const [i, k] = d.sportP.split('|').map(Number); silencieux((u) => { const s = u.classes[i].sport[k]; const set = new Set(s.periodes || []); el.checked ? set.add(Number(d.p)) : set.delete(Number(d.p)); s.periodes = [...set].sort(); }); }
+    if (d.sport) { const [i, k] = d.sport.split('|').map(Number); silencieux((u) => modifierSportPeriode(u.classes[i], k, Number(d.epsP), { [d.k]: el.value })); }
     if (d.eleveI !== undefined) maj((s) => { ul(s)[Number(d.eleveI)][d.k] = el.value; }, { rendu: false });
     if (d.tp !== undefined) maj((s) => { const e2 = ul(s)[Number(d.tp)]; e2.tempsPartiel = el.checked; if (el.checked && !e2.presences?.length) e2.presences = s.ulis.jours.map((j) => ({ id: uid(), jour: j, debut: s.ulis.journee.debut, fin: '12:00', periodes: [] })); });
     if (d.pres) { const [i, k] = d.pres.split('|').map(Number); maj((s) => { ul(s)[i].presences[k][d.k] = el.value; }, { rendu: false }); }
@@ -610,8 +633,9 @@ function brancherParametres(racine) {
     if (d.supprAesh && confirm('Retirer cette AESH ? Elle sera retirée des créneaux.')) fort((u) => { const [a] = u.aesh.splice(Number(d.supprAesh), 1); u.creneaux.forEach((c) => { c.aesh = (c.aesh || []).filter((x) => x !== a.id); }); });
     if ('ajoutClasse' in d) fort((u) => { u.classes.push({ id: uid(), nom: `Classe ${u.classes.length + 1}`, enseignant: '', niveau: '', site: u.site, sport: [] }); });
     if (d.supprClasse && confirm('Supprimer cette classe de référence ?')) maj((s) => { const [cl] = s.ulis.classes.splice(Number(d.supprClasse), 1); s.eleves.forEach((x) => { if (x.classeId === cl.id) x.classeId = ''; }); });
-    if (d.ajoutSport) fort((u) => { u.classes[Number(d.ajoutSport)].sport.push({ id: uid(), jour: u.jours[0], debut: '14:00', fin: '15:00', libelle: 'EPS', periodes: [] }); });
-    if (d.supprSport) fort((u) => { const [i, k] = ij(d.supprSport); u.classes[i].sport.splice(k, 1); });
+    if (d.epsPeriode !== undefined) fort((u) => { u.classes[Number(d.epsPeriode)].periodeEpsAffichee = Number(d.p); });
+    if (d.ajoutSport !== undefined) fort((u) => ajouterSportPeriode(u.classes[Number(d.ajoutSport)], Number(d.epsP), u.jours[0] || 'lundi'));
+    if (d.supprSport) fort((u) => { const [i, k] = ij(d.supprSport); supprimerSportPeriode(u.classes[i], k, Number(d.epsP)); });
     if ('ajoutEleve' in d) maj((s) => { s.eleves.push(nouvelEleve({ prenom: `Élève ${ul(s).length + 1}`, ulis: true, classeId: s.ulis.classes[0]?.id || '', niveau: s.ulis.classes[0]?.niveau || '' })); });
     if (d.supprEleve && confirm('Retirer cet élève du dispositif ? Il est retiré des créneaux mais reste dans l’onglet Élèves, avec son carnet.')) maj((s) => { const el = ul(s)[Number(d.supprEleve)]; el.ulis = false; s.ulis.creneaux.forEach((c) => { c.eleves = (c.eleves || []).filter((x) => x !== el.id); }); });
     if (d.ajoutPres) maj((s) => { const e2 = ul(s)[Number(d.ajoutPres)]; e2.presences.push({ id: uid(), jour: s.ulis.jours[0], debut: s.ulis.journee.debut, fin: '12:00', periodes: [] }); });

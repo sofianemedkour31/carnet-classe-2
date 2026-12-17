@@ -945,3 +945,10 @@ body.impression-paysage .zone-impression { page: paysage; }
 .ulis-biblio-picto > strong { text-align: center; font-size: 13px; overflow-wrap: anywhere; }
 .ulis-biblio-picto .boutons { justify-content: center; margin-top: auto; }
 .ulis-pictos-retires { border-top: 1px solid var(--trait); margin-top: 12px; padding-top: 12px; }
+
+/* Les réglages EPS sont indépendants pour chaque période de chaque classe. */
+.eps-entete { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 14px 0 10px; }
+.eps-entete h3 { margin: 0; font-size: 15px; }
+.eps-periodes { flex-wrap: wrap; }
+.eps-compte { margin-left: 6px; border-radius: 12px; padding: 1px 5px; background: var(--indigo-pale); font-size: 11px; }
+.eps-vide { padding: 12px; background: var(--fond); border-radius: 8px; }

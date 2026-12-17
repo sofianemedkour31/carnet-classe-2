@@ -189,6 +189,10 @@ Dans la fenêtre d'un créneau :
 
 ### Vues et impression
 
+Dans **Paramètres ULIS → Classes de référence et créneaux de sport**, chaque classe possède son propre sélecteur **P1 à P5**. Les lignes affichées sont les créneaux d'EPS ou de piscine de cette période uniquement. Ajouter, modifier ou supprimer un créneau laisse les autres périodes intactes. Par exemple, un lundi 9h–10h en P1 peut coexister avec un jeudi 14h–15h en P2. Le nombre de créneaux est indiqué à côté de chaque période.
+
+Les créneaux des anciennes sauvegardes sont repris pour leurs périodes d'origine ; un ancien créneau annuel reste présent en P1 à P5. À la première modification dans une période, ses anciens horaires sont conservés pour les autres périodes. Ces réglages font partie du carnet synchronisé dans Drive et sont utilisés pour les disponibilités, les contrôles de conflits et les calendriers élèves.
+
 *Ensemble* (tout le dispositif, créneaux simultanés côte à côte), *Coordonnateur*, *AESH* (une par AESH), *Élève*, *Classe*. *Copier la période* duplique un emploi du temps vers d'autres périodes.
 
 L'affichage **Modèle PowerPoint**, proposé par défaut, reprend le format 16:9, la grille à bordures noires, les proportions des lignes et les lignes communes (accueils, récréations, repas) du fichier « Emploi du temps ULIS 2026-2027 — Période 2 ». Cliquer sur une case ouvre son créneau. **Grille de travail** retrouve l'affichage horaire et ses contraintes. Les horaires existants sont conservés : le bouton **Appliquer les horaires du PowerPoint**, dans les paramètres ULIS, reprend la journée 8h20–16h30 et les pauses du modèle. Les horaires atypiques et les créneaux simultanés restent représentés.
